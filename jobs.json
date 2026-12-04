@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:03:23+00:00",
+ "generated": "2026-12-04T02:25:01+00:00",
  "sources": {
   "Chronicle of Higher Education Jobs": "https://jobs.chronicle.com/jobsrss/",
   "Inside Higher Ed Careers": "https://careers.insidehighered.com/jobsrss/",
@@ -9,10 +9,279 @@
   "University career sites (Workday, UC Recruit, UW Academic HR)": "https://ap.washington.edu/ahr/academic-jobs/",
   "Community submission": "https://ericianni.github.io/eecs-faculty-jobs/#submit"
  },
- "count": 776,
- "scraped_count": 775,
+ "count": 780,
+ "scraped_count": 779,
  "community_count": 1,
  "jobs": [
+  {
+   "title": "(Full-time) Computer Information Systems Instructor",
+   "institution": "Shasta College",
+   "location": "Redding",
+   "state": "CA",
+   "posted": "2026-12-04",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3582047/-full-time-computer-information-systems-instructor/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Shasta College: (Full-time) Computer Information Systems Instructor    Salary: $65,087.95 - $106,711.83 Annually  Location: Shasta College - Main Campus - Redding",
+   "modality_evidence": "description: 'in-person'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Assistant/Associate/Full Professor of Electrical Engineering",
+   "institution": "Illinois State University",
+   "location": "Normal, Illinois",
+   "state": "IL",
+   "posted": "2026-12-03",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38072074/assistant-associate-full-professor-of-electrical-engineering/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "EE",
+   "modality": "Unknown",
+   "snippet": "Illinois State University: The Dept of Electrical Engineering in the new College of Engineering at Illinois State University invites applications for one tenure-track position.",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
+   "title": "Adjunct Pool - Instructor of Electrical Engineering",
+   "institution": "North Central College",
+   "location": "Naperville, Illinois, United States",
+   "state": "IL",
+   "posted": "2026-12-03",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs",
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://jobs.chronicle.com/job/38073015/adjunct-pool-instructor-of-electrical-engineering/",
+   "alt_urls": [
+    "https://careers.insidehighered.com/job/3500555/adjunct-pool-instructor-of-electrical-engineering/"
+   ],
+   "rank": "Adjunct",
+   "field": "EE",
+   "modality": "Unknown",
+   "snippet": "North Central College: Job Type Part-time Description About the Position The Department of Mechanical and Electrical Engineering in the College of Arts and Sciences at",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
+   "title": "Adjunct Instructor of Computer Science and Engineering",
+   "institution": "North Central College",
+   "location": "Naperville, Illinois, United States",
+   "state": "IL",
+   "posted": "2026-12-03",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs",
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://jobs.chronicle.com/job/38073018/adjunct-instructor-of-computer-science-and-engineering/",
+   "alt_urls": [
+    "https://careers.insidehighered.com/job/3433727/adjunct-instructor-of-computer-science-and-engineering/"
+   ],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "North Central College: Job Type Part-time Description The Department of Computer Science and Engineering in the College of Arts and Sciences at North Central College",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
+   "title": "Part-Time Instructor Pool - Computer Science",
+   "institution": "Santa Barbara City College",
+   "location": "California, United States",
+   "state": "CA",
+   "posted": "2026-12-03",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38073372/part-time-instructor-pool-computer-science/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Santa Barbara City College: Part-Time Instructor Pool - Computer Science Salary: $82.33 - $115.20 Hourly Job Type: PT Credit Faculty Job Number: 12-2021-PP23 Closing:",
+   "modality_evidence": "description: 'in person'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Assistant Professor of Computer Science (Artificial Intelligence)",
+   "institution": "Texas A",
+   "location": "Texas, United States",
+   "state": "TX",
+   "posted": "2026-12-03",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38073330/assistant-professor-of-computer-science-artificial-intelligence-/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Texas A: Assistant Professor of Computer Science (Artificial Intelligence) Job Title Assistant Professor of Computer Science (Artificial Intelligence)",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Southwest"
+  },
+  {
+   "title": "Assistant Professor of Computer Science (Mobile Device Forensics)",
+   "institution": "Texas A",
+   "location": "Texas, United States",
+   "state": "TX",
+   "posted": "2026-12-03",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38073321/assistant-professor-of-computer-science-mobile-device-forensics-/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Texas A: Assistant Professor of Computer Science (Mobile Device Forensics) Job Title Assistant Professor of Computer Science (Mobile Device Forensics)",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Southwest"
+  },
+  {
+   "title": "Assistant/Associate/Full Professor in ECE \u2013 Quantum Hardware, Devices, and Engineering",
+   "institution": "University of Connecticut",
+   "location": "Storrs Mansfield, Connecticut",
+   "state": "CT",
+   "posted": "2026-12-03",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs",
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://jobs.chronicle.com/job/38073135/assistant-associate-full-professor-in-ece-quantum-hardware-devices-and-engineering/",
+   "alt_urls": [
+    "https://careers.insidehighered.com/job/3576786/assistant-associate-full-professor-in-ece-quantum-hardware-devices-and-engineering/"
+   ],
+   "rank": "Tenure-track Assistant",
+   "field": "Computer Eng",
+   "modality": "On-campus",
+   "snippet": "University of Connecticut: University of Connecticut invites applications for an Assistant/Associate/Full Professor in the Department of Electrical and Computer Engineering.",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Northeast/Mid-Atlantic"
+  },
+  {
+   "title": "Assistant Professor of Petroleum Engineering (Artificial Intelligence)",
+   "institution": "Texas A",
+   "location": "Texas, United States",
+   "state": "TX",
+   "posted": "2026-12-03",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38073326/assistant-professor-of-petroleum-engineering-artificial-intelligence-/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Texas A: Assistant Professor of Petroleum Engineering (Artificial Intelligence) Job Title Assistant Professor of Petroleum Engineering (Artificial",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Southwest"
+  },
+  {
+   "title": "Associate Professor of the Practice in Computer Science, Metropolitan College",
+   "institution": "Boston University",
+   "location": "Boston",
+   "state": "MA",
+   "posted": "2026-12-03",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3581677/associate-professor-of-the-practice-in-computer-science-metropolitan-college/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Boston University: Associate Professor of the Practice in Computer Science, Metropolitan College    Job Description   Associate Professor of the Practice in Computer",
+   "modality_evidence": "description: 'face-to-face'",
+   "has_full_text": true,
+   "region": "Northeast/Mid-Atlantic"
+  },
+  {
+   "title": "Assistant/Associate Professor - ECE",
+   "institution": "Miami University",
+   "location": "Oxford",
+   "state": "OH",
+   "posted": "2026-12-03",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3581925/assistant-associate-professor-ece/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "Computer Eng",
+   "modality": "On-campus",
+   "snippet": "Assistant/Associate Professor - ECE   Job Title  Assistant/Associate Professor - ECE  Department  Electrical and Computer Engineering Department",
+   "modality_evidence": "description: 'on campus'",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
+   "title": "Online Adjunct Faculty - Computer Science- Full Stack Application Development",
+   "institution": "Southern New Hampshire University",
+   "location": "Remote",
+   "state": "Remote",
+   "posted": "2026-12-03",
+   "source": "Southern New Hampshire University careers (Workday)",
+   "sources": [
+    "Southern New Hampshire University careers (Workday)"
+   ],
+   "url": "https://snhu.wd503.myworkdayjobs.com/en-US/External_Career_Site/job/Remote/Online-Adjunct-Faculty---Computer-Science--Full-Stack-Application-Development_R0014887",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "snippet": " Southern New Hampshire University is a team of innovators. World changers. Individuals who believe in progress with purpose. Since 1932, our people-centered strategy has defined us \u2014 and helped us grow a team that now serves over 180,000 learners worldwide. Our mission to transform lives is made po",
+   "modality": "Remote/Online",
+   "modality_evidence": "title/location: 'Online'",
+   "has_full_text": true,
+   "region": "Remote"
+  },
+  {
+   "title": "Assistant/Associate/Full Professor - College of Engineering - Electrical and Computer Engineering -",
+   "institution": "Northeastern University",
+   "location": "Massachusetts, United States",
+   "state": "MA",
+   "posted": "2026-12-02",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38072891/assistant-associate-full-professor-college-of-engineering-electrical-and-computer-engineering-/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "Computer Eng",
+   "modality": "On-campus",
+   "snippet": "Northeastern University: Assistant/Associate/Full Professor \u2013 College of Engineering - Electrical and Computer Engineering \u2013 Embodied, wearable & assistive AI Physical -",
+   "modality_evidence": "description: 'on-campus'",
+   "has_full_text": true,
+   "region": "Northeast/Mid-Atlantic"
+  },
   {
    "title": "Electrical and Computer Engineering: Assistant/Associate Teaching Professor in Experiential Learning",
    "institution": "University of California Santa Cruz",
@@ -32,6 +301,49 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "West"
+  },
+  {
+   "title": "Assistant Professor of Computer Engineering",
+   "institution": "University of Rhode Island",
+   "location": "Rhode Island, United States",
+   "state": "RI",
+   "posted": "2026-12-02",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs",
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://jobs.chronicle.com/job/38072832/assistant-professor-of-computer-engineering/",
+   "alt_urls": [
+    "https://careers.insidehighered.com/job/3581886/assistant-professor-of-computer-engineering/"
+   ],
+   "rank": "Tenure-track Assistant",
+   "field": "Computer Eng",
+   "modality": "On-campus",
+   "snippet": "University of Rhode Island: Assistant Professor of Computer Engineering Job Description Summary, Duties and Responsibilities, Required Qualifications and Preferred",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Northeast/Mid-Atlantic"
+  },
+  {
+   "title": "Assistant Professor in Computer Engineering, Department of Computer Science and Engineering",
+   "institution": "University of Tennessee at Chattanooga",
+   "location": "Chattanooga, Tennessee, United States",
+   "state": "TN",
+   "posted": "2026-12-02",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38073085/assistant-professor-in-computer-engineering-department-of-computer-science-and-engineering/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "Computer Eng",
+   "modality": "Unknown",
+   "snippet": "University of Tennessee at Chattanooga: Description The Department of Computer Science and Engineering at the University of Tennessee at Chattanooga (UTC) invites applications for one",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Southeast"
   },
   {
    "title": "Assistant Professor - Pedology & Soil-Ecoinformatics",
@@ -100,6 +412,26 @@
    "region": "Remote"
   },
   {
+   "title": "Assistant Professor - Integrated Circuits and Systems",
+   "institution": "University of Toronto",
+   "location": "St. George (Downtown Toronto)",
+   "state": "Other/Unknown",
+   "posted": "2026-12-02",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3581461/assistant-professor-integrated-circuits-and-systems/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "EE",
+   "modality": "On-campus",
+   "snippet": "Assistant Professor - Integrated Circuits and Systems Date Posted: 12/01/2026 Closing Date: 03/04/2027, 11:59PM ET Req ID: 50201 Job Category: Faculty",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "International/Other"
+  },
+  {
    "title": "Adjunct Professor",
    "institution": "UC Davis",
    "location": "Davis, CA",
@@ -118,6 +450,26 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "West"
+  },
+  {
+   "title": "Career-Track (Teaching) Faculty in Computer Science",
+   "institution": "University of Arizona",
+   "location": "Tucson, Arizona, United States",
+   "state": "AZ",
+   "posted": "2026-12-02",
+   "source": "CRA Career Center",
+   "sources": [
+    "CRA Career Center"
+   ],
+   "url": "https://careercenter.cra.org/job/career-track-teaching-faculty-in-computer-science-tucson-arizona-2636",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "snippet": " The Department of Computer Science at the University of Arizona is accepting applications from dedicated educators for non-tenure-eligible, Career-Track (i.e., teaching) faculty positions at various ranks. Teaching faculty are critical to the department's mission and are appointed with the expectat",
+   "modality": "Unknown",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Southwest"
   },
   {
    "title": "Open Rank, Tenured/Tenure-Track Faculty Position in Cybersecurity",
@@ -763,26 +1115,6 @@
    "region": "International/Other"
   },
   {
-   "title": "Adjunct Teaching - Electrical & Computer Engineering - ECE/ME 536 - Autonomous Aircraft Guidance, Navigation, and Control",
-   "institution": "Brigham Young University",
-   "location": "Provo, UT",
-   "state": "UT",
-   "posted": "2026-11-24",
-   "source": "Brigham Young University (Workday)",
-   "sources": [
-    "Brigham Young University (Workday)"
-   ],
-   "url": "https://byu.wd1.myworkdayjobs.com/en-US/faculty-careers/job/Provo-UT/Adjunct-Teaching---Electrical---Computer-Engineering---ECE-ME-536---Autonomous-Aircraft-Guidance--Navigation--and-Control_JR-14079",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "Computer Eng",
-   "snippet": " Job Title: Adjunct Teaching - Electrical & Computer Engineering - ECE/ME 536 - Autonomous Aircraft Guidance, Navigation, and Control Posting End Date: December 10, 2026 *NOTE: Last day to apply is Wednesday, December 9, 2026, at 11:59pm (MT) Position Start Date: January 6, 2027 Course Description: ",
-   "modality": "On-campus",
-   "modality_evidence": "inferred (research-active/relocation role): 'relocate'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "Assistant/ Associate/ Full Professor-in-Residence - Gladstone Institute of Data Science and Biotechnology and home department(s) to be determined",
    "institution": "UC Berkeley",
    "location": "Berkeley, CA",
@@ -1192,92 +1524,6 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
-   "title": "Instructor of Computer Science",
-   "institution": "University of South Carolina Upstate",
-   "location": "South Carolina, United States",
-   "state": "SC",
-   "posted": "2026-11-20",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://jobs.chronicle.com/job/38069322/instructor-of-computer-science/",
-   "alt_urls": [
-    "https://careers.insidehighered.com/job/3579187/instructor-of-computer-science/"
-   ],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "University of South Carolina Upstate: Instructor of Computer Science Posting Number: FAC00166PO26 Advertised Salary Range: Salary is commensurate with qualifications and experience.",
-   "modality_evidence": "description: 'in-person'",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
-   "title": "Adjunct Instructor, Computer Science",
-   "institution": "Tarrant County College",
-   "location": "Fort Worth, Texas, United States",
-   "state": "TX",
-   "posted": "2026-11-20",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38069824/adjunct-instructor-computer-science/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Tarrant County College: Title: Adjunct Instructor, Computer Science Department: TR Information Technology Campus Location: Trinity River Campus Employee",
-   "modality_evidence": "description: 'On-Campus'",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
-   "title": "Assistant Professor Of Computer Sciences",
-   "institution": "Metropolitan State University of Denver",
-   "location": "Colorado, United States",
-   "state": "CO",
-   "posted": "2026-11-20",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38069684/assistant-professor-of-computer-sciences/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Metropolitan State University of Denver: Assistant Professor Of Computer Sciences Metropolitan State University of Denver Department Computer Science About the University",
-   "modality_evidence": "description: 'in person'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
-   "title": "Nontenure Faculty Pool - Department of Computer Science",
-   "institution": "Texas State University",
-   "location": "Texas, United States",
-   "state": "TX",
-   "posted": "2026-11-20",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://jobs.chronicle.com/job/38069612/nontenure-faculty-pool-department-of-computer-science/",
-   "alt_urls": [
-    "https://careers.insidehighered.com/job/3516109/nontenure-faculty-pool-department-of-computer-science/"
-   ],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Texas State University: Nontenure Faculty Pool - Department of Computer Science Job Posting Number: 2026142NTL Position Description The Department of Computer Science",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
    "title": "Assistant/Associate/Full Professor, Electrical and Computer Engineering",
    "institution": "US Coast Guard Academy",
    "location": "Connecticut, United States",
@@ -1427,6 +1673,92 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
+   "title": "Adjunct Instructor, Computer Science",
+   "institution": "Tarrant County College",
+   "location": "Fort Worth, Texas, United States",
+   "state": "TX",
+   "posted": "2026-11-20",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38069824/adjunct-instructor-computer-science/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Tarrant County College: Title: Adjunct Instructor, Computer Science Department: TR Information Technology Campus Location: Trinity River Campus Employee",
+   "modality_evidence": "description: 'On-Campus'",
+   "has_full_text": true,
+   "region": "Southwest"
+  },
+  {
+   "title": "Instructor of Computer Science",
+   "institution": "University of South Carolina Upstate",
+   "location": "South Carolina, United States",
+   "state": "SC",
+   "posted": "2026-11-20",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs",
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://jobs.chronicle.com/job/38069322/instructor-of-computer-science/",
+   "alt_urls": [
+    "https://careers.insidehighered.com/job/3579187/instructor-of-computer-science/"
+   ],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "University of South Carolina Upstate: Instructor of Computer Science Posting Number: FAC00166PO26 Advertised Salary Range: Salary is commensurate with qualifications and experience.",
+   "modality_evidence": "description: 'in-person'",
+   "has_full_text": true,
+   "region": "Southeast"
+  },
+  {
+   "title": "Assistant Professor Of Computer Sciences",
+   "institution": "Metropolitan State University of Denver",
+   "location": "Colorado, United States",
+   "state": "CO",
+   "posted": "2026-11-20",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38069684/assistant-professor-of-computer-sciences/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Metropolitan State University of Denver: Assistant Professor Of Computer Sciences Metropolitan State University of Denver Department Computer Science About the University",
+   "modality_evidence": "description: 'in person'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Nontenure Faculty Pool - Department of Computer Science",
+   "institution": "Texas State University",
+   "location": "Texas, United States",
+   "state": "TX",
+   "posted": "2026-11-20",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs",
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://jobs.chronicle.com/job/38069612/nontenure-faculty-pool-department-of-computer-science/",
+   "alt_urls": [
+    "https://careers.insidehighered.com/job/3516109/nontenure-faculty-pool-department-of-computer-science/"
+   ],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Texas State University: Nontenure Faculty Pool - Department of Computer Science Job Posting Number: 2026142NTL Position Description The Department of Computer Science",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Southwest"
+  },
+  {
    "title": "Adjunct Faculty - Information Technology, Bachelor of Science (Oakland)",
    "institution": "Northeastern University",
    "location": "California, United States",
@@ -1494,13 +1826,10 @@
    "posted": "2026-11-20",
    "source": "Chronicle of Higher Education Jobs",
    "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Washington State University (Workday)"
+    "Chronicle of Higher Education Jobs"
    ],
    "url": "https://jobs.chronicle.com/job/38069147/tenure-track-tenured-faculty-position-in-electrical-engineering/",
-   "alt_urls": [
-    "https://wsu.wd5.myworkdayjobs.com/en-US/WSU_Jobs/job/Pullman-WA/Tenure-Track-Tenured-Faculty-Position-in-Electrical-Engineering_R-15485"
-   ],
+   "alt_urls": [],
    "rank": "Associate/Full/Tenured",
    "field": "EE",
    "modality": "On-campus",
@@ -1570,6 +1899,26 @@
    "region": "Southeast"
   },
   {
+   "title": "Assistant/Associate Professor, Robert C. Musson Endowed Cybersecurity Chair",
+   "institution": "University of Akron",
+   "location": "Akron, Ohio",
+   "state": "OH",
+   "posted": "2026-11-19",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38068684/assistant-associate-professor-robert-c-musson-endowed-cybersecurity-chair/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "University of Akron: Assistant/Associate Professor, Robert C. Musson Endowed Cybersecurity Chair The University of Akron Akron, OH 44325 \u00a0 The University of Akron's Dep...",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
    "title": "Assistant Professor Computer Science",
    "institution": "Cleveland State University ",
    "location": "Cleveland, Ohio",
@@ -1611,26 +1960,6 @@
    "modality_evidence": "description: 'in-person'",
    "has_full_text": true,
    "region": "Southeast"
-  },
-  {
-   "title": "Assistant/Associate Professor, Robert C. Musson Endowed Cybersecurity Chair",
-   "institution": "University of Akron",
-   "location": "Akron, Ohio",
-   "state": "OH",
-   "posted": "2026-11-19",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38068684/assistant-associate-professor-robert-c-musson-endowed-cybersecurity-chair/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "University of Akron: Assistant/Associate Professor, Robert C. Musson Endowed Cybersecurity Chair The University of Akron Akron, OH 44325 \u00a0 The University of Akron's Dep...",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Midwest"
   },
   {
    "title": "Faculty - Computer Science/Information Technology",
@@ -1696,26 +2025,6 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "Southwest"
-  },
-  {
-   "title": "Multiple Tenure-Track Faculty Positions in Artificial Intelligence",
-   "institution": "Washington State University",
-   "location": "Pullman, WA",
-   "state": "WA",
-   "posted": "2026-11-19",
-   "source": "Washington State University (Workday)",
-   "sources": [
-    "Washington State University (Workday)"
-   ],
-   "url": "https://wsu.wd5.myworkdayjobs.com/en-US/WSU_Jobs/job/Pullman-WA/Multiple-Tenure-Track-Faculty-Positions-in-Artificial-Intelligence_R-15807",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "snippet": " Online applications must be received before 11:59pm on: January 3, 2027 If a date is not listed above, review the Applicant Instructions below for more details. Available Title(s): 270-NN_FACULTY - Assistant Professor Business Title: Multiple Tenure-Track Faculty Positions in Artificial Intelligenc",
-   "modality": "On-campus",
-   "modality_evidence": "description: 'on Campus'",
-   "has_full_text": true,
-   "region": "Pacific Northwest"
   },
   {
    "title": "Joint Faculty Position in Computer Sciences and Physics at the Ecole polytechnique f\u00e9d\u00e9rale de Lausanne",
@@ -1904,6 +2213,46 @@
    "region": "Southeast"
   },
   {
+   "title": "Adjunct - Cybersecurity Instructor",
+   "institution": "Lee College",
+   "location": "Baytown",
+   "state": "TX",
+   "posted": "2026-11-18",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3577087/adjunct-cybersecurity-instructor/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Adjunct - Cybersecurity Instructor     Salary:   Job Type: Part-Time  Job Number: FY2300088  Location: Main Campus - Baytown, TX  Division: Provos",
+   "modality_evidence": "description: 'in-person'",
+   "has_full_text": true,
+   "region": "Southwest"
+  },
+  {
+   "title": "Adjunct - Computer Information Systems Instructor",
+   "institution": "Lee College",
+   "location": "Baytown",
+   "state": "TX",
+   "posted": "2026-11-18",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3577169/adjunct-computer-information-systems-instructor/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Adjunct - Computer Information Systems Instructor     Salary:   Job Type: Part-Time  Job Number: FY202100031  Location: Main Campus - Baytown, TX",
+   "modality_evidence": "description: 'in-person'",
+   "has_full_text": true,
+   "region": "Southwest"
+  },
+  {
    "title": "Assistant Professor (Tenure Track) of Scalable and Agentic AI Systems",
    "institution": "ETH Zurich",
    "location": "Zurich, Zurich, Switzerland",
@@ -2090,26 +2439,6 @@
    "region": "Midwest"
   },
   {
-   "title": "Assistant/Associate/Full Professor in ECE \u2013 Quantum Hardware, Devices, and Engineering",
-   "institution": "University of Connecticut",
-   "location": "UConn Storrs",
-   "state": "CT",
-   "posted": "2026-11-17",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://careers.insidehighered.com/job/3576786/assistant-associate-full-professor-in-ece-quantum-hardware-devices-and-engineering/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "Computer Eng",
-   "modality": "On-campus",
-   "snippet": "Search #: 499908 Work type: Full-time Location: UConn Storrs Categories: Faculty Tenure Track JOB SUMMARYThe College of Engineering at the University",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "Northeast/Mid-Atlantic"
-  },
-  {
    "title": "Assistant/Associate/Full Professor in SoC - Quantum Computing",
    "institution": "University of Connecticut",
    "location": "UConn Storrs",
@@ -2230,6 +2559,26 @@
    "region": "International/Other"
   },
   {
+   "title": "Assistant/Associate Professor in Electrical and Computer Engineering",
+   "institution": "University of Utah",
+   "location": "Utah, United States",
+   "state": "UT",
+   "posted": "2026-11-16",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38066109/assistant-associate-professor-in-electrical-and-computer-engineering/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "Computer Eng",
+   "modality": "On-campus",
+   "snippet": "University of Utah: Assistant/Associate Professor in Electrical and Computer Engineering Details The Department of Electrical and Computer Engineering at the",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
    "title": "Assistant Professor of Computer Engineering and Computer Science",
    "institution": "California State University, Long Beach",
    "location": "California, United States",
@@ -2250,26 +2599,6 @@
    "region": "West"
   },
   {
-   "title": "Assistant Professor of Instruction, Computer Science",
-   "institution": "University of Akron",
-   "location": "Akron, Ohio",
-   "state": "OH",
-   "posted": "2026-11-16",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38066631/assistant-professor-of-instruction-computer-science/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "University of Akron: Assistant Professor of Instruction, Computer Science The University of Akron Akron, OH 44325 \u00a0 Job Summary: The Department of Computer Science invi...",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Lecturer of Computer Science/Engineering",
    "institution": "Auburn University at Montgomery",
    "location": "Montgomery, Alabama, United States",
@@ -2288,46 +2617,6 @@
    "modality_evidence": "description: 'face-to-face'",
    "has_full_text": true,
    "region": "Southeast"
-  },
-  {
-   "title": "Adjunct Instructor of Computer Science/Engineering",
-   "institution": "Auburn University at Montgomery",
-   "location": "Montgomery, Alabama, United States",
-   "state": "AL",
-   "posted": "2026-11-16",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38067283/adjunct-instructor-of-computer-science-engineering/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Auburn University at Montgomery: Job Description Overview The Department of Computer Science and Computer Information Systems at Auburn University at Montgomery (AUM) invites",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
-   "title": "Assistant/Associate Professor in Electrical and Computer Engineering",
-   "institution": "University of Utah",
-   "location": "Utah, United States",
-   "state": "UT",
-   "posted": "2026-11-16",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38066109/assistant-associate-professor-in-electrical-and-computer-engineering/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "Computer Eng",
-   "modality": "On-campus",
-   "snippet": "University of Utah: Assistant/Associate Professor in Electrical and Computer Engineering Details The Department of Electrical and Computer Engineering at the",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "West"
   },
   {
    "title": "Adjunct Pool - Mathematics Department, including Data Science and Statistics",
@@ -2368,6 +2657,46 @@
    "modality_evidence": "description: 'on campus'",
    "has_full_text": true,
    "region": "West"
+  },
+  {
+   "title": "Assistant Professor of Instruction, Computer Science",
+   "institution": "University of Akron",
+   "location": "Akron, Ohio",
+   "state": "OH",
+   "posted": "2026-11-16",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38066631/assistant-professor-of-instruction-computer-science/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "University of Akron: Assistant Professor of Instruction, Computer Science The University of Akron Akron, OH 44325 \u00a0 Job Summary: The Department of Computer Science invi...",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
+   "title": "Adjunct Instructor of Computer Science/Engineering",
+   "institution": "Auburn University at Montgomery",
+   "location": "Montgomery, Alabama, United States",
+   "state": "AL",
+   "posted": "2026-11-16",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38067283/adjunct-instructor-of-computer-science-engineering/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Auburn University at Montgomery: Job Description Overview The Department of Computer Science and Computer Information Systems at Auburn University at Montgomery (AUM) invites",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Southeast"
   },
   {
    "title": "z-Part-Time Faculty Pool - Computer Science",
@@ -2451,26 +2780,6 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "West"
-  },
-  {
-   "title": "Teaching Assistant Professor - Career Track | Electrical Engineering  (Richland, WA)",
-   "institution": "Washington State University",
-   "location": "Richland, WA",
-   "state": "WA",
-   "posted": "2026-11-16",
-   "source": "Washington State University (Workday)",
-   "sources": [
-    "Washington State University (Workday)"
-   ],
-   "url": "https://wsu.wd5.myworkdayjobs.com/en-US/WSU_Jobs/job/Richland-WA/Teaching-Assistant-Professor---Career-Track---Electrical-Engineering---Richland--WA-_R-15772",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "EE",
-   "snippet": " Online applications must be received before 11:59pm on: March 16, 2027 If a date is not listed above, review the Applicant Instructions below for more details. Available Title(s): 158-NN_FACULTY - Teaching Assistant Professor - Career, 396-NN_FACULTY - New Teaching Track - Pre-Academic Year Busines",
-   "modality": "Unknown",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Pacific Northwest"
   },
   {
    "title": "Assistant Professor in Computer Science - Quantum Computing",
@@ -2593,26 +2902,6 @@
    "region": "Midwest"
   },
   {
-   "title": "International Faculty, Department of Computer Science & Informatics",
-   "institution": "Fort Hays State University",
-   "location": "Hays, Kansas, United States",
-   "state": "KS",
-   "posted": "2026-11-13",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38066346/international-faculty-department-of-computer-science-and-informatics/",
-   "alt_urls": [],
-   "rank": "Other",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Fort Hays State University: DepartmentCOBE International Faculty Job Posting TitleInternational Faculty, Department of Computer Science & Informatics Job Description",
-   "modality_evidence": "description: 'on-site'",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Assistant Professor of Education & AI Integration (MDSK) Position #004884",
    "institution": "UNC Charlotte",
    "location": "Charlotte, North Carolina",
@@ -2711,6 +3000,26 @@
    "modality_evidence": "description: 'in person'",
    "has_full_text": true,
    "region": "West"
+  },
+  {
+   "title": "International Faculty, Department of Computer Science & Informatics",
+   "institution": "Fort Hays State University",
+   "location": "Hays, Kansas, United States",
+   "state": "KS",
+   "posted": "2026-11-13",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38066346/international-faculty-department-of-computer-science-and-informatics/",
+   "alt_urls": [],
+   "rank": "Other",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Fort Hays State University: DepartmentCOBE International Faculty Job Posting TitleInternational Faculty, Department of Computer Science & Informatics Job Description",
+   "modality_evidence": "description: 'on-site'",
+   "has_full_text": true,
+   "region": "Midwest"
   },
   {
    "title": "Data Science Lecturer (Faculty Wage)",
@@ -2933,26 +3242,6 @@
    "region": "West"
   },
   {
-   "title": "Computer Science, Assistant Professor",
-   "institution": "Cal Poly Pomona",
-   "location": "California, United States",
-   "state": "CA",
-   "posted": "2026-11-11",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38064969/computer-science-assistant-professor/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Cal Poly Pomona: Computer Science, Assistant Professor Job No: 559402 Work Type: Instructional Faculty \u2013 Tenured/Tenure-Track Location: Pomona Categories: Unit",
-   "modality_evidence": "description: 'On-site'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "Non-Tenure/Professional Track Faculty in Electrical and Computer Engineering",
    "institution": "University of Texas at Austin",
    "location": "Texas, United States",
@@ -2971,6 +3260,26 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Southwest"
+  },
+  {
+   "title": "Computer Science, Assistant Professor",
+   "institution": "Cal Poly Pomona",
+   "location": "California, United States",
+   "state": "CA",
+   "posted": "2026-11-11",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38064969/computer-science-assistant-professor/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Cal Poly Pomona: Computer Science, Assistant Professor Job No: 559402 Work Type: Instructional Faculty \u2013 Tenured/Tenure-Track Location: Pomona Categories: Unit",
+   "modality_evidence": "description: 'On-site'",
+   "has_full_text": true,
+   "region": "West"
   },
   {
    "title": "Computer Information Systems, Assistant Professor",
@@ -3133,26 +3442,6 @@
    "region": "International/Other"
   },
   {
-   "title": "PT Computer Science Instructor",
-   "institution": "Foothill-De Anza Community College District",
-   "location": "California, United States",
-   "state": "CA",
-   "posted": "2026-11-10",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38064161/pt-computer-science-instructor/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Foothill-De Anza Community College District: PT Computer Science Instructor Foothill-De Anza Community College District Salary: See Position Description Job Type: Part-Time Faculty Job",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "Assistant or Associate Professor of Electrical Engineering",
    "institution": "SUNY Maritime College",
    "location": "SUNY Maritime",
@@ -3254,6 +3543,26 @@
    "modality_evidence": "description: 'in-person'",
    "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
+  },
+  {
+   "title": "PT Computer Science Instructor",
+   "institution": "Foothill-De Anza Community College District",
+   "location": "California, United States",
+   "state": "CA",
+   "posted": "2026-11-10",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38064161/pt-computer-science-instructor/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Foothill-De Anza Community College District: PT Computer Science Instructor Foothill-De Anza Community College District Salary: See Position Description Job Type: Part-Time Faculty Job",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "West"
   },
   {
    "title": "Adjunct Instructor- Part Time (Computer Science)",
@@ -3416,66 +3725,6 @@
    "region": "West"
   },
   {
-   "title": "Computer Science - Part-Time Lecturer Pool",
-   "institution": "California State University, Fullerton",
-   "location": "California, United States",
-   "state": "CA",
-   "posted": "2026-11-09",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38063272/computer-science-part-time-lecturer-pool/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "California State University, Fullerton: Computer Science - Part-Time Lecturer Pool Department of Computer SciencePart-Time Lecturer Pool POSITION The Department of Computer Science at",
-   "modality_evidence": "description: 'reside within'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
-   "title": "Assistant Professor of Computer Science (Generalist) - Department of Computer Science #27-29",
-   "institution": "California State University, Northridge",
-   "location": "California, United States",
-   "state": "CA",
-   "posted": "2026-11-09",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38063034/assistant-professor-of-computer-science-generalist-department-of-computer-science-27-29/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "California State University, Northridge: Assistant Professor of Computer Science (Generalist) - Department of Computer Science #27-29 Tenure-Track Faculty Position Announcement",
-   "modality_evidence": "description: 'in-person'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
-   "title": "Lecturer AY - Computer Science",
-   "institution": "Cal Poly Pomona",
-   "location": "California, United States",
-   "state": "CA",
-   "posted": "2026-11-09",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38063077/lecturer-ay-computer-science/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Cal Poly Pomona: Lecturer AY - Computer Science Job No: 557522 Work Type: Instructional Faculty - Temporary/Lecturer Location: Pomona Categories: Unit 3 - CFA -",
-   "modality_evidence": "description: 'On-site'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "Part - Time Instructor, Software - CIT - FY 2027",
    "institution": "College of Southern Nevada",
    "location": "Nevada, United States",
@@ -3516,6 +3765,46 @@
    "region": "West"
   },
   {
+   "title": "Computer Science - Part-Time Lecturer Pool",
+   "institution": "California State University, Fullerton",
+   "location": "California, United States",
+   "state": "CA",
+   "posted": "2026-11-09",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38063272/computer-science-part-time-lecturer-pool/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "California State University, Fullerton: Computer Science - Part-Time Lecturer Pool Department of Computer SciencePart-Time Lecturer Pool POSITION The Department of Computer Science at",
+   "modality_evidence": "description: 'reside within'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Lecturer AY - Computer Science",
+   "institution": "Cal Poly Pomona",
+   "location": "California, United States",
+   "state": "CA",
+   "posted": "2026-11-09",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38063077/lecturer-ay-computer-science/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Cal Poly Pomona: Lecturer AY - Computer Science Job No: 557522 Work Type: Instructional Faculty - Temporary/Lecturer Location: Pomona Categories: Unit 3 - CFA -",
+   "modality_evidence": "description: 'On-site'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
    "title": "Lecturer AY - Computer Information Systems",
    "institution": "Cal Poly Pomona",
    "location": "California, United States",
@@ -3532,6 +3821,26 @@
    "modality": "On-campus",
    "snippet": "Cal Poly Pomona: Lecturer AY - Computer Information Systems Job No: 556918 Work Type: Instructional Faculty - Temporary/Lecturer Location: Pomona Categories:",
    "modality_evidence": "description: 'On-site'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Assistant Professor of Computer Science (Generalist) - Department of Computer Science #27-29",
+   "institution": "California State University, Northridge",
+   "location": "California, United States",
+   "state": "CA",
+   "posted": "2026-11-09",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38063034/assistant-professor-of-computer-science-generalist-department-of-computer-science-27-29/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "California State University, Northridge: Assistant Professor of Computer Science (Generalist) - Department of Computer Science #27-29 Tenure-Track Faculty Position Announcement",
+   "modality_evidence": "description: 'in-person'",
    "has_full_text": true,
    "region": "West"
   },
@@ -3862,26 +4171,6 @@
    "region": "Midwest"
   },
   {
-   "title": " Computer Science Teaching Track Faculty Position - Assistant",
-   "institution": "Emory University",
-   "location": "Emory University, Atlanta",
-   "state": "GA",
-   "posted": "2026-11-05",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38060826/-computer-science-teaching-track-faculty-position-assistant/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Emory University: The Computer Science Department at Emory University invites applications for an Assistant Teaching Professor.",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
    "title": "Electrical Engineering Technology/Assistant Professor or Instructor/Three Year Term",
    "institution": "Northern Michigan University",
    "location": "Marquette, Michigan, United States",
@@ -4022,26 +4311,6 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
-   "title": "Computer Science / IT / Cybersecurity Adjuncts (2026-2027)",
-   "institution": "University of North Carolina at Pembroke",
-   "location": "North Carolina, United States",
-   "state": "NC",
-   "posted": "2026-11-04",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38060596/computer-science-it-cybersecurity-adjuncts-2026-2027-/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "University of North Carolina at Pembroke: Computer Science / IT / Cybersecurity Adjuncts (2026-2027) Division: Academic Affairs Department: Math & Computer Science Working Title:",
-   "modality_evidence": "description: 'on-campus'",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
    "title": "Assistant/Associate/full Professor in Electrical Engineering",
    "institution": "Texas Christian University",
    "location": "Fort Worth, Texas, United States",
@@ -4080,6 +4349,26 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "Southwest"
+  },
+  {
+   "title": "Computer Science / IT / Cybersecurity Adjuncts (2026-2027)",
+   "institution": "University of North Carolina at Pembroke",
+   "location": "North Carolina, United States",
+   "state": "NC",
+   "posted": "2026-11-04",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38060596/computer-science-it-cybersecurity-adjuncts-2026-2027-/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "University of North Carolina at Pembroke: Computer Science / IT / Cybersecurity Adjuncts (2026-2027) Division: Academic Affairs Department: Math & Computer Science Working Title:",
+   "modality_evidence": "description: 'on-campus'",
+   "has_full_text": true,
+   "region": "Southeast"
   },
   {
    "title": "Environmental Informatics and Computational Environment Science Faculty",
@@ -4140,46 +4429,6 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "Southeast"
-  },
-  {
-   "title": "Professor/Associate Professor, Division of Industrial Data Science",
-   "institution": "Lingnan University",
-   "location": "Tuen Mun, Hong Kong",
-   "state": "Other/Unknown",
-   "posted": "2026-11-04",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://careers.insidehighered.com/job/3570575/professor-associate-professor-division-of-industrial-data-science/",
-   "alt_urls": [],
-   "rank": "Associate/Full/Tenured",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "The Division is looking for an experienced Professor/Associate Professor who will (1) teach at undergraduate and postgraduate levels in related .....",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "International/Other"
-  },
-  {
-   "title": "Assistant Professor, Division of Industrial Data Science",
-   "institution": "Lingnan University",
-   "location": "Tuen Mun, Hong Kong",
-   "state": "Other/Unknown",
-   "posted": "2026-11-04",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://careers.insidehighered.com/job/3570574/assistant-professor-division-of-industrial-data-science/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "The Division is looking for experienced Assistant Professors who will (1) teach at undergraduate and postgraduate levels in related ...",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "International/Other"
   },
   {
    "title": "Faculty, Non-Tenure Track, Lecturer - Electrical and Computer Engineering",
@@ -4425,66 +4674,6 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
-   "title": "Adjunct Instructor- Computer Science (Pool)",
-   "institution": "Volunteer State Community College",
-   "location": "Tennessee, United States",
-   "state": "TN",
-   "posted": "2026-11-02",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38059336/adjunct-instructor-computer-science-pool-/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Volunteer State Community College: Adjunct Instructor- Computer Science (Pool) Volunteer State Community College Title: Adjunct Instructor- Computer Science (Pool) Institution:",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
-   "title": "Computer Science Instructor",
-   "institution": "Florida Polytechnic University",
-   "location": "Lakeland, Florida, United States",
-   "state": "FL",
-   "posted": "2026-11-02",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38059170/computer-science-instructor/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Florida Polytechnic University: Computer Science Instructor JOB DESCRIPTION SUMMARY Florida Polytechnic University invites applications for a full-time, tenure-equivalent",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
-   "title": "Assistant Professor, Electrical Engineering - Semiconductor",
-   "institution": "San Jose State University",
-   "location": "San Jose, California, United States",
-   "state": "CA",
-   "posted": "2026-11-02",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38059648/assistant-professor-electrical-engineering-semiconductor/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "EE",
-   "modality": "On-campus",
-   "snippet": "San Jose State University: Position Rank and Title: Assistant Professor, Electrical Engineering School/Department Name: Electrical Engineering Compensation: Commensurate",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "Electrical and Computer Engineering - Part-Time Lecturer Pool",
    "institution": "California State University, Fullerton",
    "location": "California, United States",
@@ -4565,6 +4754,46 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
+   "title": "Adjunct Instructor- Computer Science (Pool)",
+   "institution": "Volunteer State Community College",
+   "location": "Tennessee, United States",
+   "state": "TN",
+   "posted": "2026-11-02",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38059336/adjunct-instructor-computer-science-pool-/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Volunteer State Community College: Adjunct Instructor- Computer Science (Pool) Volunteer State Community College Title: Adjunct Instructor- Computer Science (Pool) Institution:",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Southeast"
+  },
+  {
+   "title": "Computer Science Instructor",
+   "institution": "Florida Polytechnic University",
+   "location": "Lakeland, Florida, United States",
+   "state": "FL",
+   "posted": "2026-11-02",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38059170/computer-science-instructor/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Florida Polytechnic University: Computer Science Instructor JOB DESCRIPTION SUMMARY Florida Polytechnic University invites applications for a full-time, tenure-equivalent",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Southeast"
+  },
+  {
    "title": "Adjunct Instructor- Computer Information Technology (Pool)",
    "institution": "Volunteer State Community College",
    "location": "Tennessee, United States",
@@ -4583,6 +4812,26 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Southeast"
+  },
+  {
+   "title": "Assistant Professor, Electrical Engineering - Semiconductor",
+   "institution": "San Jose State University",
+   "location": "San Jose, California, United States",
+   "state": "CA",
+   "posted": "2026-11-02",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38059648/assistant-professor-electrical-engineering-semiconductor/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "EE",
+   "modality": "On-campus",
+   "snippet": "San Jose State University: Position Rank and Title: Assistant Professor, Electrical Engineering School/Department Name: Electrical Engineering Compensation: Commensurate",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "West"
   },
   {
    "title": "Research Assistant Professor, Digital Engineering & Autonomous Systems",
@@ -4745,26 +4994,6 @@
    "region": "Pacific Northwest"
   },
   {
-   "title": "Open-Rank Professor, Computer Science",
-   "institution": "University of Austin",
-   "location": "Austin, Texas",
-   "state": "TX",
-   "posted": "2026-10-31",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38058433/open-rank-professor-computer-science/",
-   "alt_urls": [],
-   "rank": "Other",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "University of Austin: UATX seeks Computer Science faculty at all ranks to teach, conduct research, and mentor projects in computer science and AI, starting Fall 2027.",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
    "title": "CHAIR & PROFESSOR, Electrical & Computer Engineering",
    "institution": "University of Florida",
    "location": "Gainesville, Florida",
@@ -4786,6 +5015,26 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "Southeast"
+  },
+  {
+   "title": "Open-Rank Professor, Computer Science",
+   "institution": "University of Austin",
+   "location": "Austin, Texas",
+   "state": "TX",
+   "posted": "2026-10-31",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38058433/open-rank-professor-computer-science/",
+   "alt_urls": [],
+   "rank": "Other",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "University of Austin: UATX seeks Computer Science faculty at all ranks to teach, conduct research, and mentor projects in computer science and AI, starting Fall 2027.",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Southwest"
   },
   {
    "title": "Associate Professor of the Practice in Computer Science",
@@ -4826,26 +5075,6 @@
    "modality_evidence": "description: 'On-site'",
    "has_full_text": true,
    "region": "West"
-  },
-  {
-   "title": "Pro Tem Instructor (Computer Science) - Open Pool",
-   "institution": "University of Oregon",
-   "location": "Oregon, United States",
-   "state": "OR",
-   "posted": "2026-10-30",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38058729/pro-tem-instructor-computer-science-open-pool/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "University of Oregon: Pro Tem Instructor (Computer Science) - Open Pool Department: CAS Computer Science Rank: Instructor Annual Basis: 9 Month Review of",
-   "modality_evidence": "description: 'face-to-face'",
-   "has_full_text": true,
-   "region": "Pacific Northwest"
   },
   {
    "title": "Assistant Professor, Electrical Engineering - Embedded systems",
@@ -4906,6 +5135,26 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
+  },
+  {
+   "title": "Pro Tem Instructor (Computer Science) - Open Pool",
+   "institution": "University of Oregon",
+   "location": "Oregon, United States",
+   "state": "OR",
+   "posted": "2026-10-30",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38058729/pro-tem-instructor-computer-science-open-pool/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "University of Oregon: Pro Tem Instructor (Computer Science) - Open Pool Department: CAS Computer Science Rank: Instructor Annual Basis: 9 Month Review of",
+   "modality_evidence": "description: 'face-to-face'",
+   "has_full_text": true,
+   "region": "Pacific Northwest"
   },
   {
    "title": "Lecturer - Information Technology Management",
@@ -5048,26 +5297,6 @@
    "region": "Southwest"
   },
   {
-   "title": "Assistant Clinical Professor Computer Sciences",
-   "institution": "Aurora University",
-   "location": "Aurora, Illinois, United States",
-   "state": "IL",
-   "posted": "2026-10-29",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38058157/assistant-clinical-professor-computer-sciences/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Aurora University: Position Purpose: Assistant Clinical Professor in the Computer Science Program will teach primarily within the Computer Science development",
-   "modality_evidence": "description: 'face-to-face'",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Lecturer - Data Science",
    "institution": "The University of Toledo",
    "location": "Toledo, Ohio, United States",
@@ -5084,6 +5313,26 @@
    "modality": "Remote/Online",
    "snippet": "The University of Toledo: Title: Lecturer - Data Science Department Org: Schl of Interdisciplinary Data Sci - 114330 Employee Classification: F5 - Faculty Lecturer 9",
    "modality_evidence": "description: 'teaching in fully online'",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
+   "title": "Assistant Clinical Professor Computer Sciences",
+   "institution": "Aurora University",
+   "location": "Aurora, Illinois, United States",
+   "state": "IL",
+   "posted": "2026-10-29",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38058157/assistant-clinical-professor-computer-sciences/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Aurora University: Position Purpose: Assistant Clinical Professor in the Computer Science Program will teach primarily within the Computer Science development",
+   "modality_evidence": "description: 'face-to-face'",
    "has_full_text": true,
    "region": "Midwest"
   },
@@ -5348,26 +5597,6 @@
    "region": "Midwest"
   },
   {
-   "title": "Part-Time Lecturer in Computer Science",
-   "institution": "University of Texas - Rio Grande Valley",
-   "location": "Texas, United States",
-   "state": "TX",
-   "posted": "2026-10-27",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38056611/part-time-lecturer-in-computer-science/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "University of Texas - Rio Grande Valley: Part-Time Lecturer in Computer Science Job Class Code: 00052 FLSA: Exempt Posting Number: PTFRGV1092 Location: Rio Grande Valley, Texas",
-   "modality_evidence": "description: 'on-campus'",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
    "title": "Full Professor in Artificial Intelligence, Data Science, or Controls",
    "institution": "Binghamton University",
    "location": "New York, United States",
@@ -5427,6 +5656,26 @@
    "modality": "On-campus",
    "snippet": "University of Houston: Department: Electrical and Computer EngineeringSalary: Commensurate with experience/education Description: The Department of Electrical and",
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Southwest"
+  },
+  {
+   "title": "Part-Time Lecturer in Computer Science",
+   "institution": "University of Texas - Rio Grande Valley",
+   "location": "Texas, United States",
+   "state": "TX",
+   "posted": "2026-10-27",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38056611/part-time-lecturer-in-computer-science/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "University of Texas - Rio Grande Valley: Part-Time Lecturer in Computer Science Job Class Code: 00052 FLSA: Exempt Posting Number: PTFRGV1092 Location: Rio Grande Valley, Texas",
+   "modality_evidence": "description: 'on-campus'",
    "has_full_text": true,
    "region": "Southwest"
   },
@@ -5914,6 +6163,26 @@
    "region": "Remote"
   },
   {
+   "title": "School of Interactive Computing Open-Rank Tenure-Track Faculty",
+   "institution": "Georgia Institute of Technology",
+   "location": "Atlanta, Georgia",
+   "state": "GA",
+   "posted": "2026-10-25",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3566881/school-of-interactive-computing-open-rank-tenure-track-faculty/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Job Title: School of Interactive Computing Open-Rank Tenure-Track Faculty  Location: Atlanta, Georgia  Regular/Temporary: Regular  Full/Part Time: Ful",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Southeast"
+  },
+  {
    "title": "Professor (all ranks) in Verification, Validation, and Certification of AI-Enabled Complex Dynamical",
    "institution": "School of Electrcial, Computer and Energy Engineering",
    "location": "Tempe, Arizona",
@@ -5994,26 +6263,6 @@
    "region": "West"
   },
   {
-   "title": "Chair of Computer Science and Assistant Professor",
-   "institution": "Talladega College",
-   "location": "Talladega, Alabama, United States",
-   "state": "AL",
-   "posted": "2026-10-23",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38055499/chair-of-computer-science-and-assistant-professor/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Talladega College: Chair of Computer Science and Assistant Professor Responsibilities: The Department Chair is responsible for leadership in coordinating all",
-   "modality_evidence": "description: 'in person'",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
    "title": "Assistant Professor/ Associate Professor - Electrical & Computer Engineering",
    "institution": "Wayne State University",
    "location": "Detroit, Michigan, United States",
@@ -6074,26 +6323,6 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
-   "title": "Tenure-track Assistant Professor of Software Engineering for Intelligent Systems",
-   "institution": "Oakland University",
-   "location": "Rochester, Michigan",
-   "state": "MI",
-   "posted": "2026-10-23",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38055236/tenure-track-assistant-professor-of-software-engineering-for-intelligent-systems/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Oakland University: The Department of Computer Science and Engineering and the Department of Electrical and Computer Engineering need to fill one tenure-track assistan...",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Instructor in Computer Information Systems (Part-Time Pool)",
    "institution": "Ventura County Community College System Office",
    "location": "California, United States",
@@ -6112,6 +6341,26 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "West"
+  },
+  {
+   "title": "Chair of Computer Science and Assistant Professor",
+   "institution": "Talladega College",
+   "location": "Talladega, Alabama, United States",
+   "state": "AL",
+   "posted": "2026-10-23",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38055499/chair-of-computer-science-and-assistant-professor/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Talladega College: Chair of Computer Science and Assistant Professor Responsibilities: The Department Chair is responsible for leadership in coordinating all",
+   "modality_evidence": "description: 'in person'",
+   "has_full_text": true,
+   "region": "Southeast"
   },
   {
    "title": "Tenure-track Faculty, Information Science, Ithaca, NY",
@@ -6135,6 +6384,26 @@
    "modality_evidence": "description: 'on campus'",
    "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
+  },
+  {
+   "title": "Tenure-track Assistant Professor of Software Engineering for Intelligent Systems",
+   "institution": "Oakland University",
+   "location": "Rochester, Michigan",
+   "state": "MI",
+   "posted": "2026-10-23",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38055236/tenure-track-assistant-professor-of-software-engineering-for-intelligent-systems/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Oakland University: The Department of Computer Science and Engineering and the Department of Electrical and Computer Engineering need to fill one tenure-track assistan...",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Midwest"
   },
   {
    "title": "Full/Associate/Assistant Professor in Artificial Intelligence",
@@ -6897,46 +7166,6 @@
    "region": "West"
   },
   {
-   "title": "ReliaQuest Endowed Professorship in AI and Cybersecurity",
-   "institution": "University of South Florida",
-   "location": "Tampa, Florida, United States",
-   "state": "FL",
-   "posted": "2026-10-19",
-   "source": "CRA Career Center",
-   "sources": [
-    "CRA Career Center"
-   ],
-   "url": "https://careercenter.cra.org/job/reliaquest-endowed-professorship-in-ai-and-cybersecurity-tampa-florida-2519",
-   "alt_urls": [],
-   "rank": "Associate/Full/Tenured",
-   "field": "CS",
-   "snippet": " ReliaQuest Endowed Professorship in AI and Cybersecurity The University of South Florida invites applications for the ReliaQuest Endowed Professorship in AI and Cybersecurity, a tenured appointment at the associate professor or professor level with an anticipated start in fall 2027. This is an oppo",
-   "modality": "On-campus",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
-   "title": "Two Tenure-Track Assistant Professor Positions in Computer Science",
-   "institution": "Texas Christian University",
-   "location": "Fort Worth, Texas, United States",
-   "state": "TX",
-   "posted": "2026-10-19",
-   "source": "CRA Career Center",
-   "sources": [
-    "CRA Career Center"
-   ],
-   "url": "https://careercenter.cra.org/job/two-tenure-track-assistant-professor-positions-in-computer-science-fort-worth-texas-2520",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "snippet": " The Department of Computer Science at Texas Christian University (TCU) invites applications for two tenure-track Assistant Professor positions beginning Fall 2027. As TCU advances toward Carnegie R1 status, our growing department recently launched a Ph.D. program with nine fully funded doctoral stu",
-   "modality": "On-campus",
-   "modality_evidence": "inferred (research-active/relocation role): 'startup package'",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
    "title": "Assistant Professor of Cognitive Science and Computer Science",
    "institution": "Barnard College, Columbia University",
    "location": "New York, New York, United States",
@@ -6957,24 +7186,24 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
-   "title": "Assistant/Associate Professor",
-   "institution": "NC State University",
-   "location": "Raleigh, North Carolina, United States",
-   "state": "NC",
-   "posted": "2026-10-19",
-   "source": "CRA Career Center",
+   "title": "Temporary, Part-Time Computer Science Instructor - (Unsolicited)",
+   "institution": "Millersville University",
+   "location": "Pennsylvania, United States",
+   "state": "PA",
+   "posted": "2026-10-17",
+   "source": "Chronicle of Higher Education Jobs",
    "sources": [
-    "CRA Career Center"
+    "Chronicle of Higher Education Jobs"
    ],
-   "url": "https://careercenter.cra.org/job/assistant-associate-professor-raleigh-north-carolina-2522",
+   "url": "https://jobs.chronicle.com/job/38053251/temporary-part-time-computer-science-instructor-unsolicited-/",
    "alt_urls": [],
-   "rank": "Tenure-track Assistant",
+   "rank": "Adjunct",
    "field": "CS",
-   "snippet": " The Department of Computer Science at North Carolina State University seeks to fill a tenure-track or tenured faculty position at the intersection of systems, software/compilers/programming languages, and AI. Candidates with additional expertise in machine learning and high-performance computing ar",
    "modality": "Unknown",
+   "snippet": "Millersville University: Temporary, Part-Time Computer Science Instructor - (Unsolicited) Millersville University Department: Computer Science Nature of Position:",
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
-   "region": "Southeast"
+   "region": "Northeast/Mid-Atlantic"
   },
   {
    "title": "Assistant Professor in Computer Science - 105140",
@@ -7017,26 +7246,6 @@
    "region": "Southeast"
   },
   {
-   "title": "Temporary, Part-Time Computer Science Instructor - (Unsolicited)",
-   "institution": "Millersville University",
-   "location": "Pennsylvania, United States",
-   "state": "PA",
-   "posted": "2026-10-17",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38053251/temporary-part-time-computer-science-instructor-unsolicited-/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Millersville University: Temporary, Part-Time Computer Science Instructor - (Unsolicited) Millersville University Department: Computer Science Nature of Position:",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Northeast/Mid-Atlantic"
-  },
-  {
    "title": "Adjunct Professor - Information Technology Management",
    "institution": "Seton Hall University",
    "location": "New Jersey, United States",
@@ -7055,6 +7264,26 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
+  },
+  {
+   "title": "School of Computer Science Open-Rank Tenure-Track Faculty",
+   "institution": "Georgia Institute of Technology",
+   "location": "Atlanta, Georgia",
+   "state": "GA",
+   "posted": "2026-10-17",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3564341/school-of-computer-science-open-rank-tenure-track-faculty/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Job Title: School of Computer Science Open-Rank Tenure-Track Faculty  Location: Atlanta, Georgia  Regular/Temporary: Regular  Full/Part Time: Full-Tim",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Southeast"
   },
   {
    "title": "Assistant/Associate Professor - Computer Systems & AI",
@@ -7423,26 +7652,6 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
-   "title": "Faculty - Computer Science and Artificial Intelligence",
-   "institution": "IIT Delhi Abu Dhabi",
-   "location": "Abu Dhabi, UAE",
-   "state": "Other/Unknown",
-   "posted": "2026-10-14",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38051065/faculty-computer-science-and-artificial-intelligence/",
-   "alt_urls": [],
-   "rank": "Other",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "IIT Delhi Abu Dhabi: Join a prestigious international STEM university to teach, mentor, and conduct cutting-edge research in AI and computer science with institutional",
-   "modality_evidence": "inferred (research-active/relocation role): 'research lab'",
-   "has_full_text": true,
-   "region": "International/Other"
-  },
-  {
    "title": "Assistant Professor of Electrical and Computer Engineering",
    "institution": "Kennesaw State University",
    "location": "Georgia, United States",
@@ -7547,6 +7756,26 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "West"
+  },
+  {
+   "title": "Faculty - Computer Science and Artificial Intelligence",
+   "institution": "IIT Delhi Abu Dhabi",
+   "location": "Abu Dhabi, UAE",
+   "state": "Other/Unknown",
+   "posted": "2026-10-14",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38051065/faculty-computer-science-and-artificial-intelligence/",
+   "alt_urls": [],
+   "rank": "Other",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "IIT Delhi Abu Dhabi: Join a prestigious international STEM university to teach, mentor, and conduct cutting-edge research in AI and computer science with institutional",
+   "modality_evidence": "inferred (research-active/relocation role): 'research lab'",
+   "has_full_text": true,
+   "region": "International/Other"
   },
   {
    "title": "Computer Information Systems Instructor - Part-time Adjunct Pool",
@@ -7692,26 +7921,6 @@
    "region": "International/Other"
   },
   {
-   "title": "Assistant Professor of Computer Science",
-   "institution": "SUNY Oswego",
-   "location": "Oswego, New York",
-   "state": "NY",
-   "posted": "2026-10-13",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38050872/assistant-professor-of-computer-science/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "SUNY Oswego: Teaching undergraduate cybersecurity courses, as well as other core and elective computer science and software engineering courses for undergraduates.",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Northeast/Mid-Atlantic"
-  },
-  {
    "title": "Lecturer of Electrical and Computer Engineering",
    "institution": "Kennesaw State University",
    "location": "Georgia, United States",
@@ -7773,6 +7982,26 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "Southwest"
+  },
+  {
+   "title": "Assistant Professor of Computer Science",
+   "institution": "SUNY Oswego",
+   "location": "Oswego, New York",
+   "state": "NY",
+   "posted": "2026-10-13",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38050872/assistant-professor-of-computer-science/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "SUNY Oswego: Teaching undergraduate cybersecurity courses, as well as other core and elective computer science and software engineering courses for undergraduates.",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Northeast/Mid-Atlantic"
   },
   {
    "title": "Assistant or Associate Professor of Computer Science, Cybersecurity Emphasis",
@@ -7915,26 +8144,6 @@
    "region": "Southwest"
   },
   {
-   "title": "Open-Rank Faculty (Assistant, Associate, Full Professor), Computing",
-   "institution": "Florida Gulf Coast University",
-   "location": "Florida, United States",
-   "state": "FL",
-   "posted": "2026-10-12",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38050559/open-rank-faculty-assistant-associate-full-professor-computing/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Florida Gulf Coast University: Open-Rank Faculty (Assistant, Associate, Full Professor), Computing & Software Engineering Florida Gulf Coast University Job Summary With",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
    "title": "Assistant Professor - Department of Mathematics and Computer Science",
    "institution": "John Jay College of Criminal Justice",
    "location": "New York City, New York",
@@ -7973,6 +8182,26 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "Midwest"
+  },
+  {
+   "title": "Open-Rank Faculty (Assistant, Associate, Full Professor), Computing",
+   "institution": "Florida Gulf Coast University",
+   "location": "Florida, United States",
+   "state": "FL",
+   "posted": "2026-10-12",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38050559/open-rank-faculty-assistant-associate-full-professor-computing/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Florida Gulf Coast University: Open-Rank Faculty (Assistant, Associate, Full Professor), Computing & Software Engineering Florida Gulf Coast University Job Summary With",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Southeast"
   },
   {
    "title": "Tenure-Track Faculty in Computer Science & Engineering (CSE)",
@@ -8238,26 +8467,6 @@
    "region": "West"
   },
   {
-   "title": "Adjunct Instructor, Computer Science",
-   "institution": "University of Cincinnati",
-   "location": "Cincinnati, OH",
-   "state": "OH",
-   "posted": "2026-10-08",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://careers.insidehighered.com/job/3560360/adjunct-instructor-computer-science/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Current UC employees must apply internally via SuccessFactors  You are invited to apply to be included in the general pool of candidates from which q",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Adjunct Instructor, Electrical and Computer Engineering",
    "institution": "University of Cincinnati",
    "location": "Cincinnati, OH",
@@ -8338,6 +8547,26 @@
    "region": "West"
   },
   {
+   "title": "Adjunct Instructor, Computer Science",
+   "institution": "University of Cincinnati",
+   "location": "Cincinnati, OH",
+   "state": "OH",
+   "posted": "2026-10-08",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3560360/adjunct-instructor-computer-science/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Current UC employees must apply internally via SuccessFactors  You are invited to apply to be included in the general pool of candidates from which q",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
    "title": "Assistant Professor of Cybersecurity",
    "institution": "Wichita State University",
    "location": "Wichita, Kansas, United States",
@@ -8396,54 +8625,6 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "West"
-  },
-  {
-   "title": "Adjunct - Computer Science Instructor",
-   "institution": "Lee College",
-   "location": "Texas, United States",
-   "state": "TX",
-   "posted": "2026-10-06",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://jobs.chronicle.com/job/38047836/adjunct-computer-science-instructor/",
-   "alt_urls": [
-    "https://careers.insidehighered.com/job/3577058/adjunct-computer-science-instructor/"
-   ],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Lee College: Adjunct - Computer Science Instructor Salary: Job Type: Part-Time Job Number: FY202100046 Location: Main Campus - Baytown, TX Division:",
-   "modality_evidence": "description: 'in-person'",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
-   "title": "Computing and Mathematical Sciences Division - Open Rank Faculty Positions in Computer Science",
-   "institution": "Mohamed bin Zayed University of Artificial Intelligence",
-   "location": "Abu Dhabi, UAE",
-   "state": "Other/Unknown",
-   "posted": "2026-10-06",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Inside Higher Ed Careers",
-    "CRA Career Center"
-   ],
-   "url": "https://jobs.chronicle.com/job/38047900/computing-and-mathematical-sciences-division-open-rank-faculty-positions-in-computer-science/",
-   "alt_urls": [
-    "https://careers.insidehighered.com/job/3559462/computing-and-mathematical-sciences-division-open-rank-faculty-positions-in-computer-science/",
-    "https://careercenter.cra.org/job/computing-and-mathematical-sciences-division-open-rank-faculty-positions-in-computer-science-abu-dhabi-abu-dhabi-2630"
-   ],
-   "rank": "Associate/Full/Tenured",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Mohamed bin Zayed University of Artificial Intelligence: Computing and Mathematical Sciences Division - Open Rank Faculty Positions in Computer Science Mohamed bin Zayed University of Artificial Intellig...",
-   "modality_evidence": "inferred (research-active/relocation role): 'Relocation'",
-   "has_full_text": true,
-   "region": "International/Other"
   },
   {
    "title": "Assistant Professor of Cyber-Physical Systems - Department of Electrical and Computer Engineering",
@@ -8506,6 +8687,29 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
+   "title": "Adjunct - Computer Science Instructor",
+   "institution": "Lee College",
+   "location": "Texas, United States",
+   "state": "TX",
+   "posted": "2026-10-06",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs",
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://jobs.chronicle.com/job/38047836/adjunct-computer-science-instructor/",
+   "alt_urls": [
+    "https://careers.insidehighered.com/job/3577058/adjunct-computer-science-instructor/"
+   ],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Lee College: Adjunct - Computer Science Instructor Salary: Job Type: Part-Time Job Number: FY202100046 Location: Main Campus - Baytown, TX Division:",
+   "modality_evidence": "description: 'in-person'",
+   "has_full_text": true,
+   "region": "Southwest"
+  },
+  {
    "title": "Adjunct - Computer Science Instructor (Huntsville Campus)",
    "institution": "Lee College",
    "location": "Texas, United States",
@@ -8547,6 +8751,29 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "West"
+  },
+  {
+   "title": "Computing and Mathematical Sciences Division - Open Rank Faculty Positions in Computer Science",
+   "institution": "MOHAMED BIN ZAYED UNIVERSITY OF ARTIFICIAL INTELLIGENCE",
+   "location": "Abu Dhabi, UAE",
+   "state": "Other/Unknown",
+   "posted": "2026-10-06",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers",
+    "CRA Career Center"
+   ],
+   "url": "https://careers.insidehighered.com/job/3559462/computing-and-mathematical-sciences-division-open-rank-faculty-positions-in-computer-science/",
+   "alt_urls": [
+    "https://careercenter.cra.org/job/computing-and-mathematical-sciences-division-open-rank-faculty-positions-in-computer-science-abu-dhabi-abu-dhabi-2630"
+   ],
+   "rank": "Associate/Full/Tenured",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "MOHAMED BIN ZAYED UNIVERSITY OF ARTIFICIAL INTELLIGENCE: We invite outstanding candidates at all levels (Assistant, Associate, and Full Professor) to apply, in areas of Computer Science ...",
+   "modality_evidence": "inferred (research-active/relocation role): 'Relocation'",
+   "has_full_text": true,
+   "region": "International/Other"
   },
   {
    "title": "Jeff and Karen Camm Endowed Professorship in Data Science and Decision Intelligence",
@@ -8607,26 +8834,6 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Midwest"
-  },
-  {
-   "title": "Electrical and Computer Engineering, Assistant Professor",
-   "institution": "Cal Poly Pomona",
-   "location": "California, United States",
-   "state": "CA",
-   "posted": "2026-10-05",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38047632/electrical-and-computer-engineering-assistant-professor/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "Computer Eng",
-   "modality": "On-campus",
-   "snippet": "Cal Poly Pomona: Electrical and Computer Engineering, Assistant Professor Job No: 560534 Work Type: Instructional Faculty \u2013 Tenured/Tenure-Track Location:",
-   "modality_evidence": "description: 'On-site'",
-   "has_full_text": true,
-   "region": "West"
   },
   {
    "title": "Assistant/Associate Professor - Electrical and Electronics Engineering",
@@ -8709,49 +8916,6 @@
    "region": "West"
   },
   {
-   "title": "Adjunct - Cybersecurity Instructor",
-   "institution": "Lee College",
-   "location": "Texas, United States",
-   "state": "TX",
-   "posted": "2026-10-05",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://jobs.chronicle.com/job/38047756/adjunct-cybersecurity-instructor/",
-   "alt_urls": [
-    "https://careers.insidehighered.com/job/3577087/adjunct-cybersecurity-instructor/"
-   ],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Lee College: Adjunct - Cybersecurity Instructor Salary: Job Type: Part-Time Job Number: FY2300088 Location: Main Campus - Baytown, TX Division:",
-   "modality_evidence": "description: 'in-person'",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
-   "title": "Part - Time Instructor, Cybersecurity - FY 2027",
-   "institution": "College of Southern Nevada",
-   "location": "Nevada, United States",
-   "state": "NV",
-   "posted": "2026-10-05",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38047617/part-time-instructor-cybersecurity-fy-2027/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "College of Southern Nevada: Part - Time Instructor, Cybersecurity - FY 2027 Job Description The CSN CIT Cybersecurity program is looking for part-time instructors for",
-   "modality_evidence": "description: 'in person'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "Lecturer Pool - Computer Science and Information Systems: Cybersecurity AY 2026/27",
    "institution": "California State University San Marcos",
    "location": "San Marcos, California, United States",
@@ -8770,29 +8934,6 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "West"
-  },
-  {
-   "title": "Adjunct - Computer Information Systems Instructor",
-   "institution": "Lee College",
-   "location": "Texas, United States",
-   "state": "TX",
-   "posted": "2026-10-05",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://jobs.chronicle.com/job/38047708/adjunct-computer-information-systems-instructor/",
-   "alt_urls": [
-    "https://careers.insidehighered.com/job/3577169/adjunct-computer-information-systems-instructor/"
-   ],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Lee College: Adjunct - Computer Information Systems Instructor Salary: Job Type: Part-Time Job Number: FY202100031 Location: Main Campus - Baytown, TX",
-   "modality_evidence": "description: 'in-person'",
-   "has_full_text": true,
-   "region": "Southwest"
   },
   {
    "title": "Professor Information Systems Engineering and Management",
@@ -9752,26 +9893,6 @@
    "region": "Midwest"
   },
   {
-   "title": "Assistant/Associate Professor - ECE",
-   "institution": "Miami University (Ohio)",
-   "location": "Engineering Building",
-   "state": "OH",
-   "posted": "2026-09-18",
-   "source": "Miami University (Ohio) (Workday)",
-   "sources": [
-    "Miami University (Ohio) (Workday)"
-   ],
-   "url": "https://miamioh.wd5.myworkdayjobs.com/en-US/miamioh-faculty/job/Engineering-Building/Assistant-Associate-Professor---ECE_JR104831",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "Computer Eng",
-   "snippet": " Job Title Assistant/Associate Professor - ECE Department Electrical and Computer Engineering Department Worker Type Regular Pay Type Salary Salary will be commensurate with the level of the position, education, and experience. Benefit Eligible Yes Screening Date 2026-10-01 Job Description Summary T",
-   "modality": "On-campus",
-   "modality_evidence": "description: 'on campus'",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Department Chair, Robotics",
    "institution": "Robotics, University of Michigan",
    "location": "Ann Arbor, Michigan, United States",
@@ -10172,26 +10293,6 @@
    "region": "Southeast"
   },
   {
-   "title": "ASSISTANT/ASSOCIATE NTT TEACHING PROFESSOR - Computer Science #00098320",
-   "institution": "Missouri University of Science and Technology",
-   "location": "Rolla, Missouri, United States",
-   "state": "MO",
-   "posted": "2026-09-11",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38039272/assistant-associate-ntt-teaching-professor-computer-science-00098320/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Missouri University of Science and Technology: Hiring Department Computer Science Job Description The Department of Computer Science at Missouri University of Science and Technology",
-   "modality_evidence": "description: 'on campus'",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Cybersecurity and Information Technology Assistant Professor",
    "institution": "Northern Kentucky University",
    "location": "Highland Heights, Kentucky, United States",
@@ -10210,6 +10311,26 @@
    "modality_evidence": "description: 'face-to-face'",
    "has_full_text": true,
    "region": "Southeast"
+  },
+  {
+   "title": "ASSISTANT/ASSOCIATE NTT TEACHING PROFESSOR - Computer Science #00098320",
+   "institution": "Missouri University of Science and Technology",
+   "location": "Rolla, Missouri, United States",
+   "state": "MO",
+   "posted": "2026-09-11",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38039272/assistant-associate-ntt-teaching-professor-computer-science-00098320/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Missouri University of Science and Technology: Hiring Department Computer Science Job Description The Department of Computer Science at Missouri University of Science and Technology",
+   "modality_evidence": "description: 'on campus'",
+   "has_full_text": true,
+   "region": "Midwest"
   },
   {
    "title": "Assistant Professor - Quantum Information Science",
@@ -10428,26 +10549,6 @@
    "modality": "On-campus",
    "snippet": "Randolph-Macon College: Position Details: Randolph-Macon College invites applications for a tenure-track position at the rank of Assistant Professor of Data Science in",
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
-   "title": "Teaching Faculty in Applied Artificial Intelligence",
-   "institution": "University of Tennessee, Knoxville",
-   "location": "Knoxville, Tennessee, United States",
-   "state": "TN",
-   "posted": "2026-09-07",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38034128/teaching-faculty-in-applied-artificial-intelligence/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "University of Tennessee, Knoxville: Description The College of Emerging and Collaborative Studies (CECS) at the <a href= \"http://www.utk.edu/\">University of Tennessee, Knoxville's",
-   "modality_evidence": "description: 'face-to-face'",
    "has_full_text": true,
    "region": "Southeast"
   },
@@ -11887,26 +11988,6 @@
    "region": "West"
   },
   {
-   "title": "Lecturer - Operations and Information Technology Management - Haas School of Business",
-   "institution": "University of California, Berkeley",
-   "location": "Berkeley",
-   "state": "CA",
-   "posted": "2026-07-11",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://careers.insidehighered.com/job/3527840/lecturer-operations-and-information-technology-management-haas-school-of-business/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Lecturer - Operations and Information Technology Management - Haas School of Business Position overview Position title: Lecturer   Salary rang",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "Part-time Faculty Pool: Computer Information Systems",
    "institution": "Merced College",
    "location": "Merced",
@@ -11923,6 +12004,26 @@
    "modality": "On-campus",
    "snippet": "Merced College: Part-time Faculty Pool: Computer Information Systems Salary: $66.91 - $86.49 Hourly Job Type: Adjunct Faculty Job Number: 20260021 Closing:",
    "modality_evidence": "description: 'on site'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Lecturer - Operations and Information Technology Management - Haas School of Business",
+   "institution": "University of California, Berkeley",
+   "location": "Berkeley",
+   "state": "CA",
+   "posted": "2026-07-11",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3527840/lecturer-operations-and-information-technology-management-haas-school-of-business/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Lecturer - Operations and Information Technology Management - Haas School of Business Position overview Position title: Lecturer   Salary rang",
+   "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "West"
   },
@@ -12513,26 +12614,6 @@
    "region": "International/Other"
   },
   {
-   "title": "Adjunct Instructor (2 positions) \u2013 Computer Science",
-   "institution": "Hampton University",
-   "location": "Hampton, Virginia, United States",
-   "state": "VA",
-   "posted": "2026-05-21",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/37992070/adjunct-instructor-2-positions-computer-science/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Hampton University: Description The Department of Computer Science is an academic unit of Hampton University which serves traditional and non-traditional students.",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
    "title": "Research Assistant Professor of Software Engineering & Optimization \u2013 School of Engineering,",
    "institution": "Hampton University",
    "location": "Hampton, Virginia, United States",
@@ -12548,6 +12629,26 @@
    "field": "CS",
    "modality": "Unknown",
    "snippet": "Hampton University: Research Assistant Professor of Software Engineering & Optimization \u2013 School of Engineering, Architecture and Aviation Hampton University",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Southeast"
+  },
+  {
+   "title": "Adjunct Instructor (2 positions) \u2013 Computer Science",
+   "institution": "Hampton University",
+   "location": "Hampton, Virginia, United States",
+   "state": "VA",
+   "posted": "2026-05-21",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/37992070/adjunct-instructor-2-positions-computer-science/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Hampton University: Description The Department of Computer Science is an academic unit of Hampton University which serves traditional and non-traditional students.",
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Southeast"
@@ -12993,26 +13094,6 @@
    "region": "Midwest"
   },
   {
-   "title": "Computer Science, Software Engineering Adjunct",
-   "institution": "California Baptist University",
-   "location": "Riverside, California, United States",
-   "state": "CA",
-   "posted": "2026-03-09",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/37959696/computer-science-software-engineering-adjunct/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "California Baptist University: Posting Details Position Information Position Title Computer Science, Software Engineering Adjunct Position Summary The Department of",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "College of Engineering Adjunct - Electrical and Computer Engineering",
    "institution": "California Baptist University",
    "location": "Riverside, California, United States",
@@ -13028,6 +13109,26 @@
    "field": "Computer Eng",
    "modality": "Unknown",
    "snippet": "California Baptist University: Posting Details Position Information Position Title College of Engineering Adjunct - Electrical and Computer Engineering Position Summary The",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Computer Science, Software Engineering Adjunct",
+   "institution": "California Baptist University",
+   "location": "Riverside, California, United States",
+   "state": "CA",
+   "posted": "2026-03-09",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/37959696/computer-science-software-engineering-adjunct/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "California Baptist University: Posting Details Position Information Position Title Computer Science, Software Engineering Adjunct Position Summary The Department of",
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "West"
@@ -13713,29 +13814,6 @@
    "region": "West"
   },
   {
-   "title": "Adjunct Pool - Instructor of Electrical Engineering",
-   "institution": "North Central College",
-   "location": "Naperville, Illinois, United States",
-   "state": "IL",
-   "posted": "2025-11-24",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://jobs.chronicle.com/job/37919398/adjunct-pool-instructor-of-electrical-engineering/",
-   "alt_urls": [
-    "https://careers.insidehighered.com/job/3500555/adjunct-pool-instructor-of-electrical-engineering/"
-   ],
-   "rank": "Adjunct",
-   "field": "EE",
-   "modality": "Unknown",
-   "snippet": "North Central College: Posting Details Position Information Posting Number F000471 Position Title Adjunct Pool - Instructor of Electrical Engineering Department",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Adjunct Faculty/Computer Information Systems (CIS)",
    "institution": "Westchester Community College",
    "location": "Valhalla, NY",
@@ -14219,26 +14297,6 @@
    "region": "Southeast"
   },
   {
-   "title": "Lecturer - Computer Science",
-   "institution": "University of Colorado System",
-   "location": "Colorado Springs, Colorado, United States",
-   "state": "CO",
-   "posted": "2025-06-25",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/37850006/lecturer-computer-science/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "University of Colorado System: Lecturer - Computer Science (pool) College of Engineering & Applied Science Engage. Educate. Empower. Join UCCS as a Lecturer! Who We Are The",
-   "modality_evidence": "description: 'On-campus'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "Lecturer - Electrical and Computer Engineering (pool)",
    "institution": "University of Colorado System",
    "location": "Colorado Springs, Colorado, United States",
@@ -14254,6 +14312,26 @@
    "field": "Computer Eng",
    "modality": "On-campus",
    "snippet": "University of Colorado System: Lecturer - Electrical and Computer Engineering (pool) College of Engineering & Applied Science Engage. Educate. Empower. Join UCCS as a",
+   "modality_evidence": "description: 'On-campus'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Lecturer - Computer Science",
+   "institution": "University of Colorado System",
+   "location": "Colorado Springs, Colorado, United States",
+   "state": "CO",
+   "posted": "2025-06-25",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/37850006/lecturer-computer-science/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "University of Colorado System: Lecturer - Computer Science (pool) College of Engineering & Applied Science Engage. Educate. Empower. Join UCCS as a Lecturer! Who We Are The",
    "modality_evidence": "description: 'On-campus'",
    "has_full_text": true,
    "region": "West"
@@ -14339,26 +14417,6 @@
    "region": "West"
   },
   {
-   "title": "Adjunct Instructor-Computer Science (Pooled Position)",
-   "institution": "County College of Morris",
-   "location": "Randolph, New Jersey, United States",
-   "state": "NJ",
-   "posted": "2025-05-28",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/37838144/adjunct-instructor-computer-science-pooled-position-/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "County College of Morris: Posting Details Posting Summary Position Title Adjunct Instructor-Computer Science (Pooled Position) Job Category Adjunct Salary Range",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Northeast/Mid-Atlantic"
-  },
-  {
    "title": "Non-Credit Instructor - Information Technology",
    "institution": "Columbus State Community College",
    "location": "Columbus, Ohio, United States",
@@ -14377,6 +14435,26 @@
    "modality_evidence": "description: 'in person'",
    "has_full_text": true,
    "region": "Midwest"
+  },
+  {
+   "title": "Adjunct Instructor-Computer Science (Pooled Position)",
+   "institution": "County College of Morris",
+   "location": "Randolph, New Jersey, United States",
+   "state": "NJ",
+   "posted": "2025-05-28",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/37838144/adjunct-instructor-computer-science-pooled-position-/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "County College of Morris: Posting Details Posting Summary Position Title Adjunct Instructor-Computer Science (Pooled Position) Job Category Adjunct Salary Range",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Northeast/Mid-Atlantic"
   },
   {
    "title": "Adjunct Instructor-Information Technology (Pooled Position)",
@@ -14620,6 +14698,26 @@
    "modality_evidence": "title/location: 'Online'",
    "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
+  },
+  {
+   "title": "Lecturer - Engineering Data Science  - (493120 )",
+   "institution": "University of Houston",
+   "location": "Houston, Texas, United States",
+   "state": "TX",
+   "posted": "2025-01-17",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/37780124/lecturer-engineering-data-science-493120-/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "University of Houston: Department: Dean, Engineering Salary: Commensurate with experience Description: The Department of Mechanical Engineering at the University of",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Southwest"
   },
   {
    "title": "Lecturer - Electrical & Computer Engineering  - (492807 )",
@@ -15066,29 +15164,6 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Southwest"
-  },
-  {
-   "title": "Adjunct Instructor of Computer Science and Engineering",
-   "institution": "North Central College",
-   "location": "Naperville, Illinois, United States",
-   "state": "IL",
-   "posted": "2024-03-08",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://jobs.chronicle.com/job/37619408/adjunct-instructor-of-computer-science-and-engineering/",
-   "alt_urls": [
-    "https://careers.insidehighered.com/job/3433727/adjunct-instructor-of-computer-science-and-engineering/"
-   ],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "North Central College: Posting Details Position Information Posting Number F000322 Position Title Adjunct Instructor of Computer Science and Engineering Department",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Midwest"
   },
   {
    "title": "Adjunct Faculty- Data Science",
