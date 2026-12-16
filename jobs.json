@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:57:29+00:00",
+ "generated": "2026-12-16T12:46:48+00:00",
  "sources": {
   "Chronicle of Higher Education Jobs": "https://jobs.chronicle.com/jobsrss/",
   "Inside Higher Ed Careers": "https://careers.insidehighered.com/jobsrss/",
@@ -9,10 +9,73 @@
   "University career sites (Workday, UC Recruit, UW Academic HR)": "https://ap.washington.edu/ahr/academic-jobs/",
   "Community submission": "https://ericianni.github.io/eecs-faculty-jobs/#submit"
  },
- "count": 752,
- "scraped_count": 751,
+ "count": 746,
+ "scraped_count": 745,
  "community_count": 1,
  "jobs": [
+  {
+   "title": "Tenure Track Faculty, Computer Science",
+   "institution": "University of Maryland",
+   "location": "College Park, Maryland",
+   "state": "MD",
+   "posted": "2026-12-16",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38078679/tenure-track-faculty-computer-science/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "University of Maryland: University of Maryland Department of Computer Science is recruiting to fill multiple tenure-track faculty positions, starting on or after July 1, 2027",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Northeast/Mid-Atlantic"
+  },
+  {
+   "title": "Computer Science Instructor - Part-time Adjunct Pool",
+   "institution": "Kern Community College District",
+   "location": "California, United States",
+   "state": "CA",
+   "posted": "2026-12-16",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs",
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://jobs.chronicle.com/job/38079035/computer-science-instructor-part-time-adjunct-pool/",
+   "alt_urls": [
+    "https://careers.insidehighered.com/job/3587036/computer-science-instructor-part-time-adjunct-pool/"
+   ],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Kern Community College District: Computer Science Instructor - Part-time Adjunct Pool Kern Community College District Salary: $67.00 Hourly Job Type: Temporary -- Adjuncts",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Computer Information Systems Instructor - Part-time Adjunct Pool",
+   "institution": "Kern Community College District",
+   "location": "California, United States",
+   "state": "CA",
+   "posted": "2026-12-16",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38079004/computer-information-systems-instructor-part-time-adjunct-pool/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Kern Community College District: Computer Information Systems Instructor - Part-time Adjunct Pool Kern Community College District Salary: $66.00 Hourly Job Type: Temporary --",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "West"
+  },
   {
    "title": "Tenure-Track Assistant or Associate Professor of Computer Science",
    "institution": "The George Washington University, Department of Computer Science",
@@ -116,6 +179,26 @@
    "modality": "On-campus",
    "snippet": "Cerritos College: FT Computer Information Systems Instructor Salary: $87,316.00 - $140,937.00 Annually Job Type: Full Time Job Number:",
    "modality_evidence": "description: 'on-campus'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Assistant Teaching Professor (HDSI)",
+   "institution": "UC San Diego",
+   "location": "La Jolla, CA",
+   "state": "CA",
+   "posted": "2026-12-15",
+   "source": "UC Recruit",
+   "sources": [
+    "UC Recruit"
+   ],
+   "url": "https://apol-recruit.ucsd.edu/JPF04724",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "snippet": "Position overview Position title: Assistant Teaching Professor of Data Science Salary range: A reasonable salary range estimate for this position is $135,000-$155,000. \u200b\u200bThe UC Academic salary scale sets the minimum pay as determined by rank and/or step at appointment. The base salary range for this",
+   "modality": "Unknown",
+   "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "West"
   },
@@ -1688,26 +1771,6 @@
    "region": "Midwest"
   },
   {
-   "title": "Associate or Full Professor of Data Science \u2014 AI for Special Education and Accessibility",
-   "institution": "Old Dominion University",
-   "location": "Norfolk, Virginia, United States",
-   "state": "VA",
-   "posted": "2026-12-04",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38078664/associate-or-full-professor-of-data-science-ai-for-special-education-and-accessibility/",
-   "alt_urls": [],
-   "rank": "Associate/Full/Tenured",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Old Dominion University: Posting Details Posting Details Job Title Associate or Full Professor of Data Science \u2014 AI for Special Education and Accessibility Department",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
    "title": "Assistant Professor, Computer Science & Information Systems",
    "institution": "Murray State University",
    "location": "Kentucky, United States",
@@ -1727,6 +1790,26 @@
    "modality": "On-campus",
    "snippet": "Murray State University: Anticipated Start Date: August 2027 Summary of Job Duties and Responsibilities:Teach undergraduate and graduate courses in Computer Science and",
    "modality_evidence": "description: 'in-person'",
+   "has_full_text": true,
+   "region": "Southeast"
+  },
+  {
+   "title": "Associate or Full Professor of Data Science \u2014 AI for Special Education and Accessibility",
+   "institution": "Old Dominion University",
+   "location": "Norfolk, Virginia, United States",
+   "state": "VA",
+   "posted": "2026-12-04",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38078664/associate-or-full-professor-of-data-science-ai-for-special-education-and-accessibility/",
+   "alt_urls": [],
+   "rank": "Associate/Full/Tenured",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Old Dominion University: Posting Details Posting Details Job Title Associate or Full Professor of Data Science \u2014 AI for Special Education and Accessibility Department",
+   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "Southeast"
   },
@@ -4353,6 +4436,26 @@
    "region": "West"
   },
   {
+   "title": "Adjunct Pool - Mathematics Department, including Data Science and Statistics",
+   "institution": "California Lutheran University",
+   "location": "California, United States",
+   "state": "CA",
+   "posted": "2026-11-16",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38066816/adjunct-pool-mathematics-department-including-data-science-and-statistics/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "California Lutheran University: Adjunct Pool - Mathematics Department, including Data Science and Statistics Position Category: Adjunct FLSA: Exempt FTE: Location: Thousand",
+   "modality_evidence": "description: 'on campus'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
    "title": "Adjunct Pool - Computer Science Department",
    "institution": "California Lutheran University",
    "location": "California, United States",
@@ -4369,29 +4472,6 @@
    "modality": "On-campus",
    "snippet": "California Lutheran University: Adjunct Pool - Computer Science Department Position Category: Adjunct FLSA: Exempt FTE: Location: Thousand Oaks University Background: Cal",
    "modality_evidence": "description: 'on campus'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
-   "title": "z-Part-Time Faculty Pool - Computer Science",
-   "institution": "College of the Sequoias",
-   "location": "California, United States",
-   "state": "CA",
-   "posted": "2026-11-16",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://jobs.chronicle.com/job/38066933/z-part-time-faculty-pool-computer-science/",
-   "alt_urls": [
-    "https://careers.insidehighered.com/job/3468959/z-part-time-faculty-pool-computer-science/"
-   ],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "College of the Sequoias: z-Part-Time Faculty Pool - Computer Science Salary: $60.60 - $72.51 Hourly Job Type: Part-time Faculty Job Number: 4250-af-CS Closing:",
-   "modality_evidence": "description: 'face-to-face'",
    "has_full_text": true,
    "region": "West"
   },
@@ -4416,42 +4496,25 @@
    "region": "Southeast"
   },
   {
-   "title": "Asst/Assoc Professor in AI/Robotics/Optical Engineering",
-   "institution": "Norfolk State University",
-   "location": "Norfolk, Virginia, United States",
-   "state": "VA",
-   "posted": "2026-11-16",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38066431/asst-assoc-professor-in-ai-robotics-optical-engineering/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Norfolk State University: Assistant/Associate Professor in AI/Robotics/Optical Engineering Position Number \u2013 F0035 - Tenure-Track Assistant/Associate Professor in",
-   "modality_evidence": "description: 'in-person'",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
-   "title": "Adjunct Pool - Mathematics Department, including Data Science and Statistics",
-   "institution": "California Lutheran University",
+   "title": "z-Part-Time Faculty Pool - Computer Science",
+   "institution": "College of the Sequoias",
    "location": "California, United States",
    "state": "CA",
    "posted": "2026-11-16",
    "source": "Chronicle of Higher Education Jobs",
    "sources": [
-    "Chronicle of Higher Education Jobs"
+    "Chronicle of Higher Education Jobs",
+    "Inside Higher Ed Careers"
    ],
-   "url": "https://jobs.chronicle.com/job/38066816/adjunct-pool-mathematics-department-including-data-science-and-statistics/",
-   "alt_urls": [],
+   "url": "https://jobs.chronicle.com/job/38066933/z-part-time-faculty-pool-computer-science/",
+   "alt_urls": [
+    "https://careers.insidehighered.com/job/3468959/z-part-time-faculty-pool-computer-science/"
+   ],
    "rank": "Adjunct",
    "field": "CS",
    "modality": "On-campus",
-   "snippet": "California Lutheran University: Adjunct Pool - Mathematics Department, including Data Science and Statistics Position Category: Adjunct FLSA: Exempt FTE: Location: Thousand",
-   "modality_evidence": "description: 'on campus'",
+   "snippet": "College of the Sequoias: z-Part-Time Faculty Pool - Computer Science Salary: $60.60 - $72.51 Hourly Job Type: Part-time Faculty Job Number: 4250-af-CS Closing:",
+   "modality_evidence": "description: 'face-to-face'",
    "has_full_text": true,
    "region": "West"
   },
@@ -5545,26 +5608,6 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
-   "title": "Assistant Professor - Data Science",
-   "institution": "University of North Carolina Wilmington",
-   "location": "North Carolina, United States",
-   "state": "NC",
-   "posted": "2026-11-08",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38062779/assistant-professor-data-science/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "University of North Carolina Wilmington: Assistant Professor - Data Science College: College of Science and Engineering - 323 College Dept/School: Mathematics & Statistics - 32361",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
    "title": "Department Chair, Electrical Engineering & Renewable Energy",
    "institution": "Oregon Tech",
    "location": "Klamath Falls, Oregon",
@@ -5705,26 +5748,6 @@
    "region": "West"
   },
   {
-   "title": "Assistant Professor of Quantum Computing",
-   "institution": "University of Missouri - Columbia",
-   "location": "Columbia, Missouri, United States",
-   "state": "MO",
-   "posted": "2026-11-05",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38062416/assistant-professor-of-quantum-computing/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "University of Missouri - Columbia: Hiring Department The University of Missouri (MU) David L. Payne Department of Electrical Engineering and Computer Science Job Description",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Tenure-Track Faculty Position in Cybersecurity- ECE Department",
    "institution": "American University of Beirut-Maroun Semaan Faculty of Engineering and Architecture",
    "location": "Lebanon",
@@ -5761,6 +5784,26 @@
    "modality": "On-campus",
    "snippet": "University of Missouri - Columbia: Hiring Department The University of Missouri (MU) David L. Payne Department of Electrical Engineering and Computer Science Job Description",
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
+   "title": "Assistant Professor of Quantum Computing",
+   "institution": "University of Missouri - Columbia",
+   "location": "Columbia, Missouri, United States",
+   "state": "MO",
+   "posted": "2026-11-05",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38062416/assistant-professor-of-quantum-computing/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "University of Missouri - Columbia: Hiring Department The University of Missouri (MU) David L. Payne Department of Electrical Engineering and Computer Science Job Description",
+   "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Midwest"
   },
@@ -6146,26 +6189,6 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "Midwest"
-  },
-  {
-   "title": "Lecturer in Computer Science",
-   "institution": "Bowdoin College",
-   "location": "Maine, United States",
-   "state": "ME",
-   "posted": "2026-11-02",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38059266/lecturer-in-computer-science/",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Bowdoin College: Lecturer in Computer Science Bowdoin College Posting Number: F00314JP Department: Computer Science Position Summary: Bowdoin College's",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Northeast/Mid-Atlantic"
   },
   {
    "title": "Adjunct Instructor- Computer Science (Pool)",
@@ -7637,26 +7660,6 @@
    "region": "International/Other"
   },
   {
-   "title": "Lecturer Pool - 2026/2027: Computer Science",
-   "institution": "Oregon State University",
-   "location": "Bend",
-   "state": "OR",
-   "posted": "2026-10-23",
-   "source": "Oregon State University (Workday)",
-   "sources": [
-    "Oregon State University (Workday)"
-   ],
-   "url": "https://oregonstate.wd501.myworkdayjobs.com/en-US/OSU_Careers_Site/job/Bend/Lecturer-Pool---2026-2027--Computer-Science_JR0001666",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "snippet": " Important Notifications: Application Deadline: When applying, please keep in mind this posting will close at 11:59 pm the night before the posted \"end date\". Applications MUST be submitted prior to this deadline. Current Employees: Do not apply via the OSU Career site. Instead, please login to your",
-   "modality": "Unknown",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Pacific Northwest"
-  },
-  {
    "title": "Assistant Professor - Programming Languages, Compilers, and Computer Systems",
    "institution": "University of Houston",
    "location": "Houston, Texas, United States",
@@ -8057,26 +8060,6 @@
    "region": "Remote"
   },
   {
-   "title": "Instructor Pool - 2026/2027: Computer Science",
-   "institution": "Oregon State University",
-   "location": "Bend",
-   "state": "OR",
-   "posted": "2026-10-20",
-   "source": "Oregon State University (Workday)",
-   "sources": [
-    "Oregon State University (Workday)"
-   ],
-   "url": "https://oregonstate.wd501.myworkdayjobs.com/en-US/OSU_Careers_Site/job/Bend/Instructor-Pool---2026-2027--Computer-Science_JR0001579",
-   "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
-   "field": "CS",
-   "snippet": " Important Notifications: Application Deadline: When applying, please keep in mind this posting will close at 11:59 pm the night before the posted \"end date\". Applications MUST be submitted prior to this deadline. Current Employees: Do not apply via the OSU Career site. Instead, please login to your",
-   "modality": "Unknown",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Pacific Northwest"
-  },
-  {
    "title": "Assistant Professor \u2013 Intersection of Statistics and CS \u2013 Departments of Electrical Engineering & Computer Sciences and Statistics",
    "institution": "University of California Berkeley",
    "location": "Berkeley, California, United States",
@@ -8232,86 +8215,6 @@
    "field": "CS",
    "snippet": " Barnard College seeks to hire one tenure-track Assistant Professor in Cognitive Science and Computer Science for the academic year beginning July 1, 2027. The faculty member's primary affiliation and tenure line will be in the Department of Computer Science, with responsibilities split between the ",
    "modality": "Unknown",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Northeast/Mid-Atlantic"
-  },
-  {
-   "title": "Assistant Professor in Computer Science - 105140",
-   "institution": "University of West Florida",
-   "location": "Pensacola, Florida",
-   "state": "FL",
-   "posted": "2026-10-17",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38053008/assistant-professor-in-computer-science-105140/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "University of West Florida: Assistant Professor in Computer Science - 105140 The Department of Computer Science at the University of West Florida (UWF) in Pensacola, Florida, ...",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
-   "title": "Assistant Professor in Computer Science - 129540",
-   "institution": "University of West Florida",
-   "location": "Fort Walton Beach, Florida",
-   "state": "FL",
-   "posted": "2026-10-17",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38052991/assistant-professor-in-computer-science-129540/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "University of West Florida: Assistant Professor in Computer Science - 129540 The Department of Computer Science at the University of West Florida (UWF) in Pensacola, Florida, ...",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
-   "title": "Temporary, Part-Time Computer Science Instructor - (Unsolicited)",
-   "institution": "Millersville University",
-   "location": "Pennsylvania, United States",
-   "state": "PA",
-   "posted": "2026-10-17",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38053251/temporary-part-time-computer-science-instructor-unsolicited-/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Millersville University: Temporary, Part-Time Computer Science Instructor - (Unsolicited) Millersville University Department: Computer Science Nature of Position:",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Northeast/Mid-Atlantic"
-  },
-  {
-   "title": "Adjunct Professor - Information Technology Management",
-   "institution": "Seton Hall University",
-   "location": "New Jersey, United States",
-   "state": "NJ",
-   "posted": "2026-10-17",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38053199/adjunct-professor-information-technology-management/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Seton Hall University: Adjunct Professor - Information Technology Management Job No: 496202 Full Time/Part Time: Part-time Location: South Orange Categories: Faculty",
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
@@ -8473,10 +8376,10 @@
    "alt_urls": [],
    "rank": "Adjunct",
    "field": "CS",
-   "modality": "Unknown",
+   "modality": "On-campus",
    "snippet": "Adjunct Job Title:Adjunct, Information Technology - School of Tech/TradesAdjunct Job Description:Position Summary:  Frederick Community College (FCC)",
-   "modality_evidence": "no full description available",
-   "has_full_text": false,
+   "modality_evidence": "description: 'in-person'",
+   "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
   },
   {
@@ -10241,26 +10144,6 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "Southeast"
-  },
-  {
-   "title": "Assistant Professor, Tenure-Track, AI",
-   "institution": "University of Washington (Information School)",
-   "location": "Seattle UW Campus ",
-   "state": "WA",
-   "posted": "2026-09-10",
-   "source": "UW Academic HR",
-   "sources": [
-    "UW Academic HR"
-   ],
-   "url": "https://ap.washington.edu/ahr/position-details/?job_id=190340",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "snippet": " document.documentElement.classList.remove(\"no-js\"); Position Details - Academic Personnel & Faculty {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/ap.washington.edu\\/ahr\\/position-details\\/\",\"url\":\"https:\\/\\/ap.washington.edu\\/ahr\\/position-details\\/\",\"name\":\"Posit",
-   "modality": "Unknown",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Pacific Northwest"
   },
   {
    "title": "Adjunct Faculty - Computer Science  - (496573 )",
@@ -13938,6 +13821,26 @@
    "region": "West"
   },
   {
+   "title": "Adjunct Instructor-Computer Science (Pooled Position)",
+   "institution": "County College of Morris",
+   "location": "Randolph, New Jersey, United States",
+   "state": "NJ",
+   "posted": "2025-05-28",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/37838144/adjunct-instructor-computer-science-pooled-position-/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "County College of Morris: Posting Details Posting Summary Position Title Adjunct Instructor-Computer Science (Pooled Position) Job Category Adjunct Salary Range",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Northeast/Mid-Atlantic"
+  },
+  {
    "title": "Non-Credit Instructor - Information Technology",
    "institution": "Columbus State Community College",
    "location": "Columbus, Ohio, United States",
@@ -13973,26 +13876,6 @@
    "field": "CS",
    "modality": "Unknown",
    "snippet": "County College of Morris: Posting Details Posting Summary Position Title Adjunct Instructor-Information Technology (Pooled Position) Job Category Adjunct Salary Range",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Northeast/Mid-Atlantic"
-  },
-  {
-   "title": "Adjunct Instructor-Computer Science (Pooled Position)",
-   "institution": "County College of Morris",
-   "location": "Randolph, New Jersey, United States",
-   "state": "NJ",
-   "posted": "2025-05-28",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/37838144/adjunct-instructor-computer-science-pooled-position-/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "County College of Morris: Posting Details Posting Summary Position Title Adjunct Instructor-Computer Science (Pooled Position) Job Category Adjunct Salary Range",
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
