@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:18:55+00:00",
+ "generated": "2026-12-26T07:24:58+00:00",
  "sources": {
   "Chronicle of Higher Education Jobs": "https://jobs.chronicle.com/jobsrss/",
   "Inside Higher Ed Careers": "https://careers.insidehighered.com/jobsrss/",
@@ -13,6 +13,26 @@
  "scraped_count": 729,
  "community_count": 1,
  "jobs": [
+  {
+   "title": "Computer Science / Computer Information Systems (full-time, tenure-track faculty)",
+   "institution": "Moraine Valley Community College",
+   "location": "ALL SITES",
+   "state": "IL",
+   "posted": "2026-12-25",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3591473/computer-science-computer-information-systems-full-time-tenure-track-faculty-/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Job Title:Computer Science / Computer Information Systems (full-time, tenure-track faculty)Position Type:FacultyDepartment:Science, Business, & Comput",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
   {
    "title": "Assistant Professor of Practice in Health Informatics",
    "institution": "SUNY Oswego",
@@ -703,26 +723,6 @@
    "region": "Southeast"
   },
   {
-   "title": "Lead Academic Program Manager (Program Chair) - Cyber Security/AI",
-   "institution": "Western Governors University",
-   "location": "Salt Lake City, UT",
-   "state": "UT",
-   "posted": "2026-12-18",
-   "source": "Western Governors University careers (Workday)",
-   "sources": [
-    "Western Governors University careers (Workday)"
-   ],
-   "url": "https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Salt-Lake-City-UT/Lead-Academic-Program-Manager--Department-Chair----Cyber-Security-AI_JR-026542",
-   "alt_urls": [],
-   "rank": "Associate/Full/Tenured",
-   "field": "CS",
-   "snippet": " If you\u2019re passionate about building a better future for individuals, communities, and our country\u2014and you\u2019re committed to working hard to play your part in building that future\u2014consider WGU as the next step in your career. Driven by a mission to expand access to higher education through online, com",
-   "modality": "Unknown",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "26-27 Full-Time Lecturer of Statistics & Data Science for 27-28",
    "institution": "UCLA",
    "location": "Los Angeles, CA",
@@ -924,26 +924,6 @@
    "modality_evidence": "description: 'face-to-face'",
    "has_full_text": true,
    "region": "Midwest"
-  },
-  {
-   "title": "Lead Academic Program Manager (Program Chair) - Data and AI Programs",
-   "institution": "Western Governors University",
-   "location": "Salt Lake City, UT",
-   "state": "UT",
-   "posted": "2026-12-17",
-   "source": "Western Governors University careers (Workday)",
-   "sources": [
-    "Western Governors University careers (Workday)"
-   ],
-   "url": "https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Salt-Lake-City-UT/Lead-Academic-Program-Manager--Program-Chair----Data-and-AI-Programs_JR-026931",
-   "alt_urls": [],
-   "rank": "Associate/Full/Tenured",
-   "field": "CS",
-   "snippet": " If you\u2019re passionate about building a better future for individuals, communities, and our country\u2014and you\u2019re committed to working hard to play your part in building that future\u2014consider WGU as the next step in your career. Driven by a mission to expand access to higher education through online, com",
-   "modality": "Unknown",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "West"
   },
   {
    "title": "Tenure-Track (Research) Faculty Position: Position in the area of Cybersecurity, Computing and Software",
@@ -2238,6 +2218,26 @@
    "modality_evidence": "description: 'on campus'",
    "has_full_text": true,
    "region": "West"
+  },
+  {
+   "title": "Neal Pendergraft Endowed Associate Professor of Computer Science",
+   "institution": "University of Arkansas at Fort Smith",
+   "location": "Fort Smith, Arkansas, United States",
+   "state": "AR",
+   "posted": "2026-12-09",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38075435/neal-pendergraft-endowed-associate-professor-of-computer-science/",
+   "alt_urls": [],
+   "rank": "Associate/Full/Tenured",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "University of Arkansas at Fort Smith: Current University of Arkansas System employees, including student employees and graduate assistants, need to log in to Workday via <a",
+   "modality_evidence": "description: 'in-person'",
+   "has_full_text": true,
+   "region": "Southeast"
   },
   {
    "title": "Temp Faculty: Computer Science & Information Systems Instructor (Spring 2027)",
@@ -3690,6 +3690,26 @@
    "region": "International/Other"
   },
   {
+   "title": "Adjunct Faculty, Cybersecurity",
+   "institution": "Austin Community College",
+   "location": "Austin",
+   "state": "TX",
+   "posted": "2026-11-29",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3580542/adjunct-faculty-cybersecurity/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Adjunct Faculty, Cybersecurity    Austin Community College    Job Posting Closing Times: Job postings are removed from advertising at 12:00 A.M. o",
+   "modality_evidence": "description: 'on campus'",
+   "has_full_text": true,
+   "region": "Southwest"
+  },
+  {
    "title": "Assistant Professor, Electrical Engineering (Tenure Track)",
    "institution": "Manhattan University",
    "location": "Riverdale, New York, United States",
@@ -4952,10 +4972,13 @@
    "posted": "2026-11-18",
    "source": "Chronicle of Higher Education Jobs",
    "sources": [
-    "Chronicle of Higher Education Jobs"
+    "Chronicle of Higher Education Jobs",
+    "Inside Higher Ed Careers"
    ],
    "url": "https://jobs.chronicle.com/job/38068617/workforce-skills-instructor-cybersecurity/",
-   "alt_urls": [],
+   "alt_urls": [
+    "https://careers.insidehighered.com/job/3578084/workforce-skills-instructor-cybersecurity/"
+   ],
    "rank": "Instructor/Lecturer/NTT",
    "field": "CS",
    "modality": "Unknown",
@@ -7609,49 +7632,6 @@
    "region": "Midwest"
   },
   {
-   "title": "Part-Time Lecturer in Computer Science",
-   "institution": "University of Texas - Rio Grande Valley",
-   "location": "Texas, United States",
-   "state": "TX",
-   "posted": "2026-10-27",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38056611/part-time-lecturer-in-computer-science/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "University of Texas - Rio Grande Valley: Part-Time Lecturer in Computer Science Job Class Code: 00052 FLSA: Exempt Posting Number: PTFRGV1092 Location: Rio Grande Valley, Texas",
-   "modality_evidence": "description: 'on-campus'",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
-   "title": "Adjunct Faculty, Cybersecurity",
-   "institution": "Austin Community College",
-   "location": "Texas, United States",
-   "state": "TX",
-   "posted": "2026-10-27",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs",
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://jobs.chronicle.com/job/38056534/adjunct-faculty-cybersecurity/",
-   "alt_urls": [
-    "https://careers.insidehighered.com/job/3580542/adjunct-faculty-cybersecurity/"
-   ],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Austin Community College: Adjunct Faculty, Cybersecurity Austin Community College Job Posting Closing Times: Job postings are removed from advertising at 12:00 A.M. on",
-   "modality_evidence": "description: 'on-campus'",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
    "title": "Assistant or Associate Professor - Applied Quantum Computing  - (497145 )",
    "institution": "University of Houston",
    "location": "Houston, Texas, United States",
@@ -7755,26 +7735,6 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
-   "title": "Professor (All Ranks) Quantum & Optical Science and Engineering",
-   "institution": "School of Electrcial, Computer and Energy Engineering",
-   "location": "Tempe, Arizona",
-   "state": "AZ",
-   "posted": "2026-10-26",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38056188/professor-all-ranks-quantum-and-optical-science-and-engineering-/",
-   "alt_urls": [],
-   "rank": "Associate/Full/Tenured",
-   "field": "Other",
-   "modality": "On-campus",
-   "snippet": "School of Electrcial, Computer and Energy Engineering: Quantum information theory, quantum machine learning, quantum networks, quantum communication, integrated photonics, quantum optics, quantum sensing.",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
    "title": "Assistant Professor of Cybersecurity",
    "institution": "California State University San Marcos",
    "location": "San Marcos, California, United States",
@@ -7813,26 +7773,6 @@
    "modality_evidence": "description: 'in-person'",
    "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
-  },
-  {
-   "title": "Professor (all ranks) in Secure and Trustworthy AI Systems",
-   "institution": "Arizona State University",
-   "location": "Tempe, Arizona",
-   "state": "AZ",
-   "posted": "2026-10-26",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38056077/professor-all-ranks-in-secure-and-trustworthy-ai-systems/",
-   "alt_urls": [],
-   "rank": "Associate/Full/Tenured",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Arizona State University: ASU seeks applicants for a tenure-track or tenured faculty position in Secure and Trustworthy AI Systems.",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "Southwest"
   },
   {
    "title": "Lecturer/ Associate Professor / Professor in Electrical Engineering Fundamentals",
@@ -8841,6 +8781,26 @@
    "region": "Midwest"
   },
   {
+   "title": "Adjunct Instructor, Electrical and Computer Engineering",
+   "institution": "University of Cincinnati",
+   "location": "Cincinnati, OH",
+   "state": "OH",
+   "posted": "2026-10-08",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3560361/adjunct-instructor-electrical-and-computer-engineering/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "Computer Eng",
+   "modality": "Unknown",
+   "snippet": "Current UC employees must apply internally via SuccessFactors  You are invited to apply to be included in the general pool of candidates from which q",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
    "title": "Assistant/Associate Professor - Computer Engineering",
    "institution": "The University of Nebraska\u2013Lincoln",
    "location": "Lincoln, NE",
@@ -9249,6 +9209,26 @@
    "region": "Midwest"
   },
   {
+   "title": "Assistant Professor, Mathematics & Computer Science Tenure-Track, UC Blue Ash College",
+   "institution": "University of Cincinnati",
+   "location": "Cincinnati, OH",
+   "state": "OH",
+   "posted": "2026-10-01",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3557555/assistant-professor-mathematics-and-computer-science-tenure-track-uc-blue-ash-college/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Current UC employees must apply internally via SuccessFactors  Faculty rank and compensation will be based on experience and academic credentials. Ne",
+   "modality_evidence": "description: 'in-person'",
+   "has_full_text": true,
+   "region": "Midwest"
+  },
+  {
    "title": "Cybersecurity Instructor",
    "institution": "UCLA",
    "location": "Los Angeles, CA",
@@ -9353,6 +9333,26 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Southwest"
+  },
+  {
+   "title": "Full Professor in Artificial Intelligence, Data Science, or Controls",
+   "institution": "Binghamton University, State University of New York",
+   "location": "Binghamton, NY",
+   "state": "NY",
+   "posted": "2026-09-30",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3557064/full-professor-in-artificial-intelligence-data-science-or-controls/",
+   "alt_urls": [],
+   "rank": "Associate/Full/Tenured",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Category:: Faculty Subscribe::  Department:: Department of Biomedical Engineering, Watson College Locations:: Binghamton, NY Posted:: Sep 24, 2026 Clo",
+   "modality_evidence": "inferred (research-active/relocation role): 'startup package'",
+   "has_full_text": true,
+   "region": "Northeast/Mid-Atlantic"
   },
   {
    "title": "Assistant Professor - School of Information - Ethical AI, Information Generation & Retrieval, and",
@@ -9578,26 +9578,6 @@
    "region": "Midwest"
   },
   {
-   "title": "Tenure Track Assistant Professor in Computer Science - Bioinformatics",
-   "institution": "San Jos\u00e9 State University",
-   "location": "San Jos\u00e9",
-   "state": "CA",
-   "posted": "2026-09-23",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://careers.insidehighered.com/job/3554714/tenure-track-assistant-professor-in-computer-science-bioinformatics/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Job no: 562389 Work type: Instructional Faculty \u2013 Tenured/Tenure-Track Location: San Jos\u00e9 Categories: Unit 3 - CFA - California Faculty Association, T",
-   "modality_evidence": "description: 'On-site'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "Assistant Professor of Mathematics - Statistics or Data Science",
    "institution": "San Jos\u00e9 State University",
    "location": "San Jos\u00e9",
@@ -9613,6 +9593,26 @@
    "field": "CS",
    "modality": "On-campus",
    "snippet": "Job no: 562269 Work type: Instructional Faculty \u2013 Tenured/Tenure-Track Location: San Jos\u00e9 Categories: Unit 3 - CFA - California Faculty Association, F",
+   "modality_evidence": "description: 'On-site'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Tenure Track Assistant Professor in Computer Science - Bioinformatics",
+   "institution": "San Jos\u00e9 State University",
+   "location": "San Jos\u00e9",
+   "state": "CA",
+   "posted": "2026-09-23",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3554714/tenure-track-assistant-professor-in-computer-science-bioinformatics/",
+   "alt_urls": [],
+   "rank": "Tenure-track Assistant",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "Job no: 562389 Work type: Instructional Faculty \u2013 Tenured/Tenure-Track Location: San Jos\u00e9 Categories: Unit 3 - CFA - California Faculty Association, T",
    "modality_evidence": "description: 'On-site'",
    "has_full_text": true,
    "region": "West"
@@ -12596,7 +12596,7 @@
    ],
    "url": "https://jobs.chronicle.com/job/37953555/adjunct-faculty-computer-information-technology/",
    "alt_urls": [
-    "https://careers.insidehighered.com/job/3488972/adjunct-faculty-computer-information-technology/"
+    "https://careers.insidehighered.com/job/3555681/adjunct-faculty-computer-information-technology/"
    ],
    "rank": "Adjunct",
    "field": "CS",
