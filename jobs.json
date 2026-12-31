@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T08:15:53+00:00",
+ "generated": "2026-12-31T08:15:25+00:00",
  "sources": {
   "Chronicle of Higher Education Jobs": "https://jobs.chronicle.com/jobsrss/",
   "Inside Higher Ed Careers": "https://careers.insidehighered.com/jobsrss/",
@@ -9,10 +9,50 @@
   "University career sites (Workday, UC Recruit, UW Academic HR)": "https://ap.washington.edu/ahr/academic-jobs/",
   "Community submission": "https://ericianni.github.io/eecs-faculty-jobs/#submit"
  },
- "count": 727,
- "scraped_count": 726,
+ "count": 721,
+ "scraped_count": 720,
  "community_count": 1,
  "jobs": [
+  {
+   "title": "Part - Time Instructor, JUMPSTART - Computing and Information Technology - FY 2027",
+   "institution": "College of Southern Nevada",
+   "location": "Nevada, United States",
+   "state": "NV",
+   "posted": "2026-12-30",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38083844/part-time-instructor-jumpstart-computing-and-information-technology-fy-2027/",
+   "alt_urls": [],
+   "rank": "Instructor/Lecturer/NTT",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "College of Southern Nevada: Part - Time Instructor, JUMPSTART - Computing and Information Technology - FY 2027 Job Description Teach pre-approved CSN Jumpstart Classes",
+   "modality_evidence": "description: 'on-Campus'",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
+   "title": "Adjunct Instructor (IT support)",
+   "institution": "Calbright College",
+   "location": "Sacramento, CA",
+   "state": "CA",
+   "posted": "2026-12-30",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3592104/adjunct-instructor-it-support-/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "On-campus",
+   "snippet": "The Position  Title:Adjunct Instructor (IT support)Position Type:Part-time (67%)Requisition No:27015Category:FacultySupervisor:Department Chair, Techn",
+   "modality_evidence": "description: 'in person'",
+   "has_full_text": true,
+   "region": "West"
+  },
   {
    "title": "Associtate / Assistant Professor / Lecturer in Computer Science",
    "institution": "Wenzhou Business College",
@@ -1047,6 +1087,26 @@
    "modality_evidence": "description: 'face-to-face'",
    "has_full_text": true,
    "region": "Midwest"
+  },
+  {
+   "title": "Lead Academic Program Manager (Program Chair) - Data and AI Programs",
+   "institution": "Western Governors University",
+   "location": "Salt Lake City, UT",
+   "state": "UT",
+   "posted": "2026-12-17",
+   "source": "Western Governors University careers (Workday)",
+   "sources": [
+    "Western Governors University careers (Workday)"
+   ],
+   "url": "https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Salt-Lake-City-UT/Lead-Academic-Program-Manager--Program-Chair----Data-and-AI-Programs_JR-026931",
+   "alt_urls": [],
+   "rank": "Associate/Full/Tenured",
+   "field": "CS",
+   "snippet": " If you\u2019re passionate about building a better future for individuals, communities, and our country\u2014and you\u2019re committed to working hard to play your part in building that future\u2014consider WGU as the next step in your career. Driven by a mission to expand access to higher education through online, com",
+   "modality": "Unknown",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "West"
   },
   {
    "title": "Tenure-Track (Research) Faculty Position: Position in the area of Cybersecurity, Computing and Software",
@@ -3453,26 +3513,6 @@
    "region": "International/Other"
   },
   {
-   "title": "Adjunct Professor",
-   "institution": "UC Davis",
-   "location": "Davis, CA",
-   "state": "CA",
-   "posted": "2026-12-02",
-   "source": "UC Recruit",
-   "sources": [
-    "UC Recruit"
-   ],
-   "url": "https://recruit.ucdavis.edu/JPF07943",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "snippet": "Position overview Salary range: $121,300-$212,000 Application Window Open date: December 2, 2026 Most recent review date: Thursday, Dec 17, 2026 at 11:59pm (Pacific Time) Applications received after this date will be reviewed by the search committee if the position has not yet been filled. Final dat",
-   "modality": "On-campus",
-   "modality_evidence": "inferred (research-active/relocation role): 'research program'",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
    "title": "Career-Track (Teaching) Faculty in Computer Science",
    "institution": "University of Arizona",
    "location": "Tucson, Arizona, United States",
@@ -3973,26 +4013,6 @@
    "region": "Southwest"
   },
   {
-   "title": "Assistant/Associate Professor of Nursing: Nursing Informatics and Information Technology",
-   "institution": "Montclair State University",
-   "location": "Montclair, New Jersey, United States",
-   "state": "NJ",
-   "posted": "2026-11-25",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38071096/assistant-associate-professor-of-nursing-nursing-informatics-and-information-technology/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Montclair State University: IMPORTANT APPLICATION INSTRUCTIONS: Upload Resume or Curriculum Vitae for automatic population of information to the application. The contact",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Northeast/Mid-Atlantic"
-  },
-  {
    "title": "Computer Science Instructor",
    "institution": "Southern University at Shreveport",
    "location": "Shreveport, LA",
@@ -4283,10 +4303,13 @@
    "posted": "2026-11-23",
    "source": "Chronicle of Higher Education Jobs",
    "sources": [
-    "Chronicle of Higher Education Jobs"
+    "Chronicle of Higher Education Jobs",
+    "CRA Career Center"
    ],
    "url": "https://jobs.chronicle.com/job/38069928/chair-of-the-school-of-computational-science-and-engineering-cse-/",
-   "alt_urls": [],
+   "alt_urls": [
+    "https://careercenter.cra.org/job/chair-of-the-school-of-computational-science-and-engineering-cse-atlanta-georgia-2635"
+   ],
    "rank": "Associate/Full/Tenured",
    "field": "CS",
    "modality": "Unknown",
@@ -5272,29 +5295,6 @@
    "modality_evidence": "inferred (research-active/relocation role): 'research program'",
    "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
-  },
-  {
-   "title": "Chair of the School of Computational Science and Engineering (CSE)",
-   "institution": "Georgia Institute of Technology",
-   "location": "Atlanta, Georgia",
-   "state": "GA",
-   "posted": "2026-11-17",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers",
-    "CRA Career Center"
-   ],
-   "url": "https://careers.insidehighered.com/job/3576815/chair-of-the-school-of-computational-science-and-engineering-cse-/",
-   "alt_urls": [
-    "https://careercenter.cra.org/job/chair-of-the-school-of-computational-science-and-engineering-cse-atlanta-georgia-2635"
-   ],
-   "rank": "Associate/Full/Tenured",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Job Title: Chair of the School of Computational Science and Engineering (CSE)  Location: Atlanta, Georgia  Regular/Temporary: Regular  Full/Part Time:",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southeast"
   },
   {
    "title": "Adjunct Instructor - Information Technology",
@@ -7169,6 +7169,26 @@
    "region": "Southeast"
   },
   {
+   "title": "Endowed Chair in Computer Science in Artificial Intelligence",
+   "institution": "Morgan State University",
+   "location": "Baltimore, Maryland, United States",
+   "state": "MD",
+   "posted": "2026-11-02",
+   "source": "Chronicle of Higher Education Jobs",
+   "sources": [
+    "Chronicle of Higher Education Jobs"
+   ],
+   "url": "https://jobs.chronicle.com/job/38059565/endowed-chair-in-computer-science-in-artificial-intelligence/",
+   "alt_urls": [],
+   "rank": "Associate/Full/Tenured",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Morgan State University: Posting Details Posting Summary Job Title Endowed Chair in Computer Science in Artificial Intelligence Division Divison of Academic Affairs",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "Northeast/Mid-Atlantic"
+  },
+  {
    "title": "Research Assistant Professor, Digital Engineering & Autonomous Systems",
    "institution": "George Mason University",
    "location": "Fairfax, Virginia, United States",
@@ -7795,26 +7815,6 @@
    "region": "Remote"
   },
   {
-   "title": "School of Interactive Computing Open-Rank Tenure-Track Faculty",
-   "institution": "Georgia Institute of Technology",
-   "location": "Atlanta, Georgia",
-   "state": "GA",
-   "posted": "2026-10-25",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://careers.insidehighered.com/job/3566881/school-of-interactive-computing-open-rank-tenure-track-faculty/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Job Title: School of Interactive Computing Open-Rank Tenure-Track Faculty  Location: Atlanta, Georgia  Regular/Temporary: Regular  Full/Part Time: Ful",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southeast"
-  },
-  {
    "title": "Instructor in Computer Information Systems (Part-Time Pool)",
    "institution": "Ventura County Community College District",
    "location": "Ventura",
@@ -8313,26 +8313,6 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Northeast/Mid-Atlantic"
-  },
-  {
-   "title": "School of Computer Science Open-Rank Tenure-Track Faculty",
-   "institution": "Georgia Institute of Technology",
-   "location": "Atlanta, Georgia",
-   "state": "GA",
-   "posted": "2026-10-17",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://careers.insidehighered.com/job/3564341/school-of-computer-science-open-rank-tenure-track-faculty/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Job Title: School of Computer Science Open-Rank Tenure-Track Faculty  Location: Atlanta, Georgia  Regular/Temporary: Regular  Full/Part Time: Full-Tim",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southeast"
   },
   {
    "title": "Assistant/Associate/Full Professor (Tenure / Tenure Track), Department of Computer Science",
@@ -8921,26 +8901,6 @@
    "region": "West"
   },
   {
-   "title": "Assistant Professor of Hardware Security",
-   "institution": "Wichita State University",
-   "location": "Wichita, Kansas, United States",
-   "state": "KS",
-   "posted": "2026-10-05",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/38048002/assistant-professor-of-hardware-security/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "Computer Eng",
-   "modality": "On-campus",
-   "snippet": "Wichita State University: Department: Electrical and Computer Engineering Campus Location: Wichita, KS - WSU Main Campus Hire Type: Full Time Pay: Range beginning",
-   "modality_evidence": "description: 'on-site'",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Open Rank Faculty Position in Computer Science: Artificial Intelligence and Machine Learning",
    "institution": "UC Irvine",
    "location": "Irvine, CA",
@@ -9021,21 +8981,21 @@
    "region": "West"
   },
   {
-   "title": "Professor of Practice",
-   "institution": "Tulane University",
-   "location": "New Orleans, Louisiana, United States",
-   "state": "LA",
+   "title": "Assistant Professor of Information Technology",
+   "institution": "Middle Georgia State University",
+   "location": "MGA - Macon",
+   "state": "GA",
    "posted": "2026-10-02",
-   "source": "CRA Career Center",
+   "source": "Inside Higher Ed Careers",
    "sources": [
-    "CRA Career Center"
+    "Inside Higher Ed Careers"
    ],
-   "url": "https://careercenter.cra.org/job/professor-of-practice-new-orleans-louisiana-2479",
+   "url": "https://careers.insidehighered.com/job/3557932/assistant-professor-of-information-technology/",
    "alt_urls": [],
-   "rank": "Instructor/Lecturer/NTT",
+   "rank": "Tenure-track Assistant",
    "field": "CS",
-   "snippet": " The Department of Computer Science at Tulane University invites applications for a Professor of Practice position starting Fall 2027. We seek candidates to expand expertise in computer systems and programming languages, including cybersecurity, databases, distributed systems, compilers, and operati",
    "modality": "Unknown",
+   "snippet": "Job Title: Assistant Professor of Information Technology  Location: MGA - Macon  Regular/Temporary: Regular  Full/Part Time: Full-Time  Job ID: 304219",
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Southeast"
@@ -9129,26 +9089,6 @@
    "region": "Midwest"
   },
   {
-   "title": "Assistant Professor, Mathematics & Computer Science Tenure-Track, UC Blue Ash College",
-   "institution": "University of Cincinnati",
-   "location": "Cincinnati, OH",
-   "state": "OH",
-   "posted": "2026-10-01",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://careers.insidehighered.com/job/3557555/assistant-professor-mathematics-and-computer-science-tenure-track-uc-blue-ash-college/",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "On-campus",
-   "snippet": "Current UC employees must apply internally via SuccessFactors  Faculty rank and compensation will be based on experience and academic credentials. Ne",
-   "modality_evidence": "description: 'in-person'",
-   "has_full_text": true,
-   "region": "Midwest"
-  },
-  {
    "title": "Cybersecurity Instructor",
    "institution": "UCLA",
    "location": "Los Angeles, CA",
@@ -9167,46 +9107,6 @@
    "modality_evidence": "description: 'in person'",
    "has_full_text": true,
    "region": "West"
-  },
-  {
-   "title": "Professor in Computer Architecture and Operating Systems",
-   "institution": "Technical University of Munich (TUM)",
-   "location": "Munich, Bavaria, Germany",
-   "state": "Other/Unknown",
-   "posted": "2026-10-01",
-   "source": "CRA Career Center",
-   "sources": [
-    "CRA Career Center"
-   ],
-   "url": "https://careercenter.cra.org/job/professor-in-computer-architecture-and-operating-systems-munich-bavaria-2469",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "Computer Eng",
-   "snippet": " The Technical University of Munich (TUM) invites applications for the position of Professor in \u00bb Computer Architecture and Operating Systems \u00ab W2 Tenure Track Assistant Professor (with tenure track to W3) or W3 Associate/Full Professor; to begin as soon as possible. The professorship is endowed by ",
-   "modality": "On-campus",
-   "modality_evidence": "inferred (research-active/relocation role): 'relocation'",
-   "has_full_text": true,
-   "region": "International/Other"
-  },
-  {
-   "title": "Professor in Distributed Systems and Security",
-   "institution": "Technical University of Munich (TUM)",
-   "location": "Munich, Bavaria, Germany",
-   "state": "Other/Unknown",
-   "posted": "2026-10-01",
-   "source": "CRA Career Center",
-   "sources": [
-    "CRA Career Center"
-   ],
-   "url": "https://careercenter.cra.org/job/professor-in-distributed-systems-and-security-munich-bavaria-2470",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "Computer Eng",
-   "snippet": " The Technical University of Munich (TUM) invites applications for the position of Professor in \u00bb Distributed Systems and Security \u00ab W2 Tenure Track Assistant Professor (with tenure track to W3) or W3 Associate/Full Professor; to begin as soon as possible. The professorship is endowed by the Dieter ",
-   "modality": "On-campus",
-   "modality_evidence": "inferred (research-active/relocation role): 'relocation'",
-   "has_full_text": true,
-   "region": "International/Other"
   },
   {
    "title": "Assistant Teaching Professor in Electrical Engineering - Engineering & Mathematics",
@@ -12567,26 +12467,6 @@
    "region": "Southeast"
   },
   {
-   "title": "Adjunct Faculty, Computer Science & Programming-COSC",
-   "institution": "Lone Star College",
-   "location": "Houston, Texas, United States",
-   "state": "TX",
-   "posted": "2026-02-10",
-   "source": "Chronicle of Higher Education Jobs",
-   "sources": [
-    "Chronicle of Higher Education Jobs"
-   ],
-   "url": "https://jobs.chronicle.com/job/37949959/adjunct-faculty-computer-science-and-programming-cosc/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "Lone Star College: Commitment to Mission At Lone Star College System, every employee contributes to our mission of providing transformational educational",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "Southwest"
-  },
-  {
    "title": "Adjunct Instructor \u2013 Electrical Engineering Technology",
    "institution": "Pellissippi State Community College",
    "location": "Knoxville, Tennessee, United States",
@@ -13067,6 +12947,26 @@
    "region": "Northeast/Mid-Atlantic"
   },
   {
+   "title": "Part-Time Computer Information Systems (CIS) & Technology (CIT) Instructor (Pool)",
+   "institution": "West Valley-Mission Community College District",
+   "location": "Saratoga, CA",
+   "state": "CA",
+   "posted": "2025-10-23",
+   "source": "Inside Higher Ed Careers",
+   "sources": [
+    "Inside Higher Ed Careers"
+   ],
+   "url": "https://careers.insidehighered.com/job/3418838/part-time-computer-information-systems-cis-and-technology-cit-instructor-pool-/",
+   "alt_urls": [],
+   "rank": "Adjunct",
+   "field": "CS",
+   "modality": "Unknown",
+   "snippet": "Position Title:Part-Time Computer Information Systems (CIS) & Technology (CIT) Instructor (Pool)Campus:Mission CollegeDefinition:PART-TIME, ASSOCIATE",
+   "modality_evidence": "no modality cues in full description",
+   "has_full_text": true,
+   "region": "West"
+  },
+  {
    "title": "Adjunct Faculty for Computer Sciences",
    "institution": "Gardner-Webb University",
    "location": "Boiling Springs, North Carolina, United States",
@@ -13225,26 +13125,6 @@
    "field": "CS",
    "modality": "Unknown",
    "snippet": "Position Title:Part-Time Computer Information Systems (CIS) Instructor (Pool)Campus:West Valley CollegeDefinition:PART-TIME, ASSOCIATE FACULTY POOL  A",
-   "modality_evidence": "no modality cues in full description",
-   "has_full_text": true,
-   "region": "West"
-  },
-  {
-   "title": "Part-Time Computer Information Systems (CIS) & Technology (CIT) Instructor (Pool)",
-   "institution": "West Valley-Mission Community College District",
-   "location": "Saratoga",
-   "state": "CA",
-   "posted": "2025-08-16",
-   "source": "Inside Higher Ed Careers",
-   "sources": [
-    "Inside Higher Ed Careers"
-   ],
-   "url": "https://careers.insidehighered.com/job/3386860/part-time-computer-information-systems-cis-and-technology-cit-instructor-pool-/",
-   "alt_urls": [],
-   "rank": "Adjunct",
-   "field": "CS",
-   "modality": "Unknown",
-   "snippet": "West Valley-Mission Community College District: Part-Time Computer Information Systems (CIS) & Technology (CIT) Instructor (Pool) Closing Date: Definition: PART-TIME, ASSOCIATE FACULTY P",
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "West"
