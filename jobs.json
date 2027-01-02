@@ -9,9 +9,9 @@
   "University career sites (Workday, UC Recruit, UW Academic HR)": "https://ap.washington.edu/ahr/academic-jobs/",
   "Community submission": "https://ericianni.github.io/eecs-faculty-jobs/#submit"
  },
- "count": 717,
+ "count": 716,
  "scraped_count": 716,
- "community_count": 1,
+ "community_count": 0,
  "jobs": [
   {
    "title": "Part - Time Instructor, JUMPSTART - Computing and Information Technology - FY 2027",
@@ -8959,34 +8959,6 @@
    "modality_evidence": "no modality cues in full description",
    "has_full_text": true,
    "region": "Southeast"
-  },
-  {
-   "title": "Assistant Professor in Computer Science",
-   "institution": "Indiana University South Bend (Department of Computer and Information Sciences)",
-   "location": "South Bend, IN",
-   "state": "IN",
-   "region": "Midwest",
-   "posted": "2026-10-02",
-   "source": "Community submission",
-   "sources": [
-    "Community submission"
-   ],
-   "url": "https://indiana.peopleadmin.com/postings/34320",
-   "alt_urls": [],
-   "rank": "Tenure-track Assistant",
-   "field": "CS",
-   "modality": "Unknown",
-   "modality_evidence": "",
-   "has_full_text": false,
-   "snippet": "Computer Science. Test submission by Job Finder Bot",
-   "community": true,
-   "tags": [
-    "community-added"
-   ],
-   "submitted": "2026-10-02",
-   "submission_id": "fcf15b4f62bb382e",
-   "deadline": "2027-01-01",
-   "expires": "2027-01-01"
   },
   {
    "title": "Electrical Engineering | Assistant Professor Tenure Track Fall 2027| I02573",
